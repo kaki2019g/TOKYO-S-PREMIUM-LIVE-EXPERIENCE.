@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:19:30.366Z",
+  "updatedAt": "2026-12-01T14:37:05.934Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -8,7 +8,10 @@
       "title": "GARY BARTZ &amp; NTU",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -23,7 +26,10 @@
       "title": "PLATINA JAZZ",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -43,7 +49,7 @@
         "20:00"
       ],
       "price": "¥11,500〜",
-      "availability": "SOLD OUT",
+      "availability": "販売終了",
       "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21790/top/top_ev-21790_1_1793172923.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21790&date=2026-12-01",
@@ -56,7 +62,10 @@
       "title": "GARY BARTZ &amp; NTU",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -71,7 +80,10 @@
       "title": "PLATINA JAZZ",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -122,7 +134,10 @@
       "title": "SAI \"FLOW TONES 26\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥7,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -137,7 +152,10 @@
       "title": "高岡早紀 Birthday Premium Live 2026",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -152,7 +170,10 @@
       "title": "Music and Bullet Ⅱ",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -167,7 +188,10 @@
       "title": "SOIL&amp;\"PIMP\"SESSIONS YEAR-END SPECIAL LIVE 2026 IN TOKYO「SO il WHAT」",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -218,7 +242,10 @@
       "title": "Music and Bullet Ⅱ",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -233,7 +260,10 @@
       "title": "SOIL&amp;\"PIMP\"SESSIONS YEAR-END SPECIAL LIVE 2026 IN TOKYO「SO il WHAT」",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -266,7 +296,10 @@
       "title": "LEE RITENOUR",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -281,7 +314,10 @@
       "title": "Music and Bullet Ⅱ",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -296,7 +332,10 @@
       "title": "LEE RITENOUR",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -311,7 +350,9 @@
       "title": "Music and Bullet Ⅱ",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "19:30"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -326,7 +367,10 @@
       "title": "\"CINEMA SONGBOOK\" directed by SHU KANEMATSU",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -359,7 +403,10 @@
       "title": "LEE RITENOUR",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -392,7 +439,10 @@
       "title": "Rei presents \"JAM! JAM! JAM!\" 2026",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥7,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -407,7 +457,10 @@
       "title": "TADATAKA UNNO TRIO",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥6,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -422,7 +475,10 @@
       "title": "KAZUKI KATO TREASURE BOX 2026 - MAN TO MAN3 -",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥10,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -437,7 +493,10 @@
       "title": "NAOKO TERAI QUARTET Christmas Special \"The Precious Night 2026\" at Blue Note Tokyo",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -488,7 +547,10 @@
       "title": "KAZUKI KATO TREASURE BOX 2026 - MAN TO MAN3 -",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "15:30",
+        "18:30"
+      ],
       "price": "¥10,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -503,7 +565,10 @@
       "title": "TANK AND THE BANGAS：The Last Balloon Tour",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -536,7 +601,10 @@
       "title": "TANK AND THE BANGAS：The Last Balloon Tour",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -551,7 +619,10 @@
       "title": "松本伊代 早見優 SWEET WINTER ～Yesterday Once More～",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "15:00",
+        "18:00"
+      ],
       "price": "¥15,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -566,7 +637,10 @@
       "title": "TANK AND THE BANGAS：The Last Balloon Tour",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -581,7 +655,10 @@
       "title": "THREE VISITORS featuring EDWARD SIMON, SCOTT COLLEY &amp; BRIAN BLADE",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥11,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -614,7 +691,10 @@
       "title": "DOMi &amp; JD BECK",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "21:00"
+      ],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -647,7 +727,10 @@
       "title": "THREE VISITORS featuring EDWARD SIMON, SCOTT COLLEY &amp; BRIAN BLADE",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥11,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -680,7 +763,10 @@
       "title": "THREE VISITORS featuring Edward Simon, Scott Colley &amp; Brian Blade",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥11,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -695,7 +781,9 @@
       "title": "古舘と客人と vol.42 古舘伊知郎 蒼井優",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "20:00"
+      ],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -710,7 +798,10 @@
       "title": "TROPICAL JAZZ BIG BAND",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -725,7 +816,10 @@
       "title": "松原健之 クリスマスディナーショー2026",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "14:30",
+        "17:45"
+      ],
       "price": "¥23,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -776,7 +870,10 @@
       "title": "MARLENE - Timeless Elegance - featuring THREESOME &amp; Strings",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -791,7 +888,10 @@
       "title": "TROPICAL JAZZ BIG BAND",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -806,7 +906,9 @@
       "title": "AKIKO WADA -SOUL POWER-",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "19:00"
+      ],
       "price": "¥18,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -839,7 +941,10 @@
       "title": "JASON MORAN plays DUKE ELLINGTON",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -854,7 +959,9 @@
       "title": "AKIKO WADA -SOUL POWER-",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00"
+      ],
       "price": "¥18,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -869,7 +976,10 @@
       "title": "JASON MORAN plays DUKE ELLINGTON",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -920,7 +1030,10 @@
       "title": "kanekoayanoと荒地のエリカたち live",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥7,700",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -935,7 +1048,10 @@
       "title": "Salyu × Strings A Christmas Evening of Light",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -950,7 +1066,10 @@
       "title": "COREY KING \"Change the Wind\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -965,7 +1084,10 @@
       "title": "HOLLY COLE : Swinging Christmas with Strings",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -998,7 +1120,10 @@
       "title": "GLAY TAKURO Christmas Live \"Journey without a map 2026\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1013,7 +1138,10 @@
       "title": "HOLLY COLE : Swinging Christmas with Strings",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1046,7 +1174,10 @@
       "title": "HOLLY COLE : Swinging Christmas with Strings",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1061,7 +1192,10 @@
       "title": "Special Christmas Evening with LAURA ANGLADE",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1094,7 +1228,10 @@
       "title": "Christmas Evening with EMMET COHEN",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "21:00"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1109,7 +1246,10 @@
       "title": "Special Christmas Evening with LAURA ANGLADE",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "21:00"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1142,7 +1282,10 @@
       "title": "Christmas Evening with EMMET COHEN",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "21:00"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1175,7 +1318,10 @@
       "title": "Special Christmas Evening with LAURA ANGLADE",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "21:00"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1190,7 +1336,10 @@
       "title": "Christmas Evening with EMMET COHEN",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1210,8 +1359,8 @@
         "19:00"
       ],
       "price": "¥13,000〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21612/top/top_ev-21610_1_1784865981.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
       "source": "https://www.billboard-live.com/tokyo"
@@ -1223,7 +1372,10 @@
       "title": "山中千尋トリオ バースデイ・スペシャル・ライヴ 2026",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1238,7 +1390,10 @@
       "title": "Christmas Evening with EMMET COHEN",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1271,7 +1426,10 @@
       "title": "SCOOBIE DO チャンプレコード20周年！デラックスワンマンショー！",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥7,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1286,7 +1444,10 @@
       "title": "HIROMI THE TRIO PROJECT featuring James Genus &amp; Simon Phillips",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1301,7 +1462,10 @@
       "title": "MATT BIANCO",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥12,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1352,7 +1516,10 @@
       "title": "HIROMI THE TRIO PROJECT featuring James Genus &amp; Simon Phillips",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1367,7 +1534,10 @@
       "title": "MATT BIANCO",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥12,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1382,7 +1552,10 @@
       "title": "HIROMI THE TRIO PROJECT featuring James Genus &amp; Simon Phillips",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:00",
+        "19:00"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1397,7 +1570,10 @@
       "title": "MATT BIANCO",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥12,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1412,7 +1588,10 @@
       "title": "HIROMI THE TRIO PROJECT featuring James Genus &amp; Simon Phillips",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "19:30",
+        "23:00"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1427,7 +1606,10 @@
       "title": "MATT BIANCO",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "19:30",
+        "22:45"
+      ],
       "price": "¥12,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1442,7 +1624,10 @@
       "title": "HIROMI THE TRIO PROJECT featuring James Genus &amp; Simon Phillips",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:00",
+        "19:00"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1457,7 +1642,10 @@
       "title": "HIROMI THE TRIO PROJECT featuring James Genus &amp; Simon Phillips",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:00",
+        "19:00"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1472,7 +1660,10 @@
       "title": "民謡クルセイダーズ 迎春！MINYO IS BACK IN TOWN 2027 NEW YEAR AT COTTON CLUB 〜フレディ塚本Birthday Special!!〜",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1487,7 +1678,10 @@
       "title": "HIROMI THE TRIO PROJECT featuring James Genus &amp; Simon Phillips",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:00",
+        "19:00"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1502,7 +1696,10 @@
       "title": "民謡クルセイダーズ 迎春！MINYO IS BACK IN TOWN 2027 NEW YEAR AT COTTON CLUB 〜フレディ塚本Birthday Special!!〜",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1517,7 +1714,10 @@
       "title": "STEAM ENGINE featuring Hiro Kimura, Tomoaki Baba, Yusuke Sase, Shota Watanabe &amp; Keisuke Furuki",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥6,600",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1532,7 +1732,10 @@
       "title": "TOSHIKI SOEJIMA 8th Anniversary Live",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥7,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1547,7 +1750,9 @@
       "title": "MARTHA KATO Trio with Strings",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "19:30"
+      ],
       "price": "¥7,700",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1562,7 +1767,10 @@
       "title": "TOSHIKI SOEJIMA 8th Anniversary Live",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥7,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1577,7 +1785,10 @@
       "title": "BLUE NOTE TOKYO ALL-STAR JAZZ ORCHESTRA directed by ERIC MIYASHIRO with special guest JOSE JAMES",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1592,7 +1803,9 @@
       "title": "KOYUKIと魔女の物語 vol.0",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "19:00"
+      ],
       "price": "¥6,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1607,7 +1820,10 @@
       "title": "JOSE JAMES presents Facing East: The Music of John Coltrane with special guest RON BLAKE",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1622,7 +1838,10 @@
       "title": "KOZZY IWAKAWA 素晴らしき音楽世界旅行 新春スペシャル〜大人の新年会",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥7,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1655,7 +1874,10 @@
       "title": "JOSE JAMES presents Facing East: The Music of John Coltrane with special guest RON BLAKE",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1688,7 +1910,10 @@
       "title": "大西順子 - ジャズ・ピアノ・ソロ リサイタル - American Classics",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1721,7 +1946,10 @@
       "title": "Jazz Momentum 2027",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1736,7 +1964,10 @@
       "title": "JOSE JAMES presents Facing East: The Music of John Coltrane with special guest RON BLAKE",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1751,7 +1982,10 @@
       "title": "Jazz Momentum 2027",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1766,7 +2000,10 @@
       "title": "JEFF PARKER ETA IVtet",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1781,7 +2018,10 @@
       "title": "JEFF PARKER ETA IVtet",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1796,7 +2036,9 @@
       "title": "古舘と客人と vol.43 古舘伊知郎 西加奈子",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "20:00"
+      ],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1829,7 +2071,10 @@
       "title": "Fujikochans produced by YUJI OHNO introducing Fujikochans 2027",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1844,7 +2089,10 @@
       "title": "JEFF PARKER ETA IVtet",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1877,7 +2125,10 @@
       "title": "Fujikochans produced by YUJI OHNO introducing Fujikochans 2027",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1892,7 +2143,10 @@
       "title": "isles",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1907,7 +2161,10 @@
       "title": "INCOGNITO",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥13,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1940,7 +2197,10 @@
       "title": "The TRAVELLERS with NAOYUKI FUJII &amp; TATSUYA NAKAMURA",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥7,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1955,7 +2215,10 @@
       "title": "INCOGNITO",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥13,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1970,7 +2233,10 @@
       "title": "NEW YORK VOICES Farewell Tour 2027",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1985,7 +2251,10 @@
       "title": "INCOGNITO",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥13,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2000,7 +2269,10 @@
       "title": "NEW YORK VOICES Farewell Tour 2027",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2033,7 +2305,10 @@
       "title": "INCOGNITO",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥13,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2066,7 +2341,10 @@
       "title": "NEW YORK VOICES Farewell Tour 2027",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2081,7 +2359,10 @@
       "title": "INCOGNITO",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥13,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2114,7 +2395,10 @@
       "title": "NEW YORK VOICES Farewell Tour 2027",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2147,7 +2431,10 @@
       "title": "INCOGNITO",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥13,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2162,7 +2449,10 @@
       "title": "名渡山遼 Birthday Live 〜Dear Ohana 2027〜",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥7,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2177,7 +2467,10 @@
       "title": "THE MESSTHETICS AND JAMES BRANDON LEWIS",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2192,7 +2485,10 @@
       "title": "井草聖ニ Crossover Guitar",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥7,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2225,7 +2521,10 @@
       "title": "THE MESSTHETICS AND JAMES BRANDON LEWIS",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2276,7 +2575,10 @@
       "title": "THE MESSTHETICS AND JAMES BRANDON LEWIS",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2309,7 +2611,10 @@
       "title": "木住野佳子トリオ New Year Live 2027",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥7,700",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2360,7 +2665,9 @@
       "title": "KEI AKAGI TRIO 「BACKFLOATING &amp; MIDNIGHT SIDEWALK」",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "19:00"
+      ],
       "price": "¥6,600",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2375,7 +2682,10 @@
       "title": "Kroi featuring INCOGNITO horns",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2390,7 +2700,10 @@
       "title": "NATHAN EAST \"Ultimate Songbook Tour\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2405,7 +2718,10 @@
       "title": "SENRI OE TRIO",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2456,7 +2772,10 @@
       "title": "NATHAN EAST \"Ultimate Songbook Tour\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2471,7 +2790,10 @@
       "title": "SENRI OE TRIO",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2486,7 +2808,10 @@
       "title": "SENRI OE TRIO",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2519,7 +2844,10 @@
       "title": "若井優也 TRIO featuring 楠井五月 &amp; 石若駿 The Next Movement 11th Anniversary Concert",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥6,600",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2534,7 +2862,10 @@
       "title": "BLUE NOTE TOKYO ALL-STAR JAZZ ORCHESTRA directed by ERIC MIYASHIRO with special guest GRETCHEN PARLATO",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥10,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2567,7 +2898,10 @@
       "title": "GRETCHEN PARLATO \"The Wise Ones\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥9,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2600,7 +2934,10 @@
       "title": "GRETCHEN PARLATO \"The Wise Ones\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2633,7 +2970,10 @@
       "title": "GRETCHEN PARLATO \"The Wise Ones\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2684,7 +3024,10 @@
       "title": "TOKU \"TRIBUTES\" Release Live 2027",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2717,7 +3060,10 @@
       "title": "TYREEK McDOLE",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2750,7 +3096,10 @@
       "title": "TYREEK McDOLE",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2765,7 +3114,10 @@
       "title": "広瀬未来ジャズオーケストラ",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥7,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2780,7 +3132,10 @@
       "title": "TYREEK McDOLE",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2795,7 +3150,10 @@
       "title": "伊東たけし メロウ・マッドネス・セプテット \"Luxury Night 2027\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2828,7 +3186,10 @@
       "title": "伊東たけし メロウ・マッドネス・セプテット \"Luxury Night 2027\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2861,7 +3222,10 @@
       "title": "DOLPHIN HYPERSPACE featuring LUKE TITUS",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2876,7 +3240,10 @@
       "title": "DOLPHIN HYPERSPACE featuring LUKE TITUS",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2891,7 +3258,10 @@
       "title": "MOLLY TUTTLE + KETCH SECOR (of Old Crow Medicine Show)",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2906,7 +3276,10 @@
       "title": "和田唱 SOLO COVERS vol.4 -Songs I Gave Away-",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥9,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2921,7 +3294,10 @@
       "title": "MOLLY TUTTLE + KETCH SECOR (of Old Crow Medicine Show)",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2954,7 +3330,10 @@
       "title": "\"Be My Valentine\" An Evening of Love Songs with BRENNA WHITAKER",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2969,7 +3348,9 @@
       "title": "MARI NATSUKI \"MARI de MODE 9\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "19:00"
+      ],
       "price": "¥16,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2984,7 +3365,10 @@
       "title": "\"Be My Valentine\" An Evening of Love Songs with BRENNA WHITAKER",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2999,7 +3383,9 @@
       "title": "MARI NATSUKI \"MARI de MODE 9\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "19:00"
+      ],
       "price": "¥16,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3014,7 +3400,10 @@
       "title": "\"Be My Valentine\" An Evening of Love Songs with BRENNA WHITAKER",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3029,7 +3418,9 @@
       "title": "MARI NATSUKI \"MARI de MODE 9\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "19:00"
+      ],
       "price": "¥16,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3062,7 +3453,10 @@
       "title": "bohemianvoodoo Live at COTTON CLUB",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥7,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3113,7 +3507,10 @@
       "title": "IVAN LINS",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥13,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3128,7 +3525,10 @@
       "title": "米倉利紀 sTYle72 basic. 2027 -white CATTLE party",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "17:30",
+        "20:30"
+      ],
       "price": "¥9,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3143,7 +3543,10 @@
       "title": "IVAN LINS",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥13,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3176,7 +3579,10 @@
       "title": "IVAN LINS",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥13,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3191,13 +3597,34 @@
       "title": "IVAN LINS",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥13,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
       "image": "https://reserve.bluenote.co.jp/reserve/img/event/4043.jpg",
       "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4043",
       "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
+      "id": "cotton-club-2027-02-22-浅葉裕文 \"plays standards\" vol.3",
+      "date": "2027-02-22",
+      "venue": "cotton-club",
+      "title": "浅葉裕文 \"Plays Standards\" vol.3",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
+      "price": "¥7,800",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5802.jpg",
+      "url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5802",
+      "source": "https://www.cottonclubjapan.co.jp/jp/"
     },
     {
       "id": "billboard-ev-21785-2027-02-22",
@@ -3218,28 +3645,16 @@
       "source": "https://www.billboard-live.com/tokyo"
     },
     {
-      "id": "cotton-club-2027-02-22-浅葉裕文 \"plays standards\" vol.3",
-      "date": "2027-02-22",
-      "venue": "cotton-club",
-      "title": "浅葉裕文 \"Plays Standards\" vol.3",
-      "subtitle": "",
-      "genre": "",
-      "shows": [],
-      "price": "¥7,800",
-      "availability": "公式サイトで確認",
-      "availabilityType": "unknown",
-      "image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5802.jpg",
-      "url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5802",
-      "source": "https://www.cottonclubjapan.co.jp/jp/"
-    },
-    {
       "id": "blue-note-2027-02-23-yoichi murata big band featuring ivan lins",
       "date": "2027-02-23",
       "venue": "blue-note",
       "title": "YOICHI MURATA BIG BAND featuring IVAN LINS",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3254,7 +3669,10 @@
       "title": "米倉利紀 sTYle72 basic. 2027 -white CATTLE party",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "15:30",
+        "18:30"
+      ],
       "price": "¥9,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3287,7 +3705,10 @@
       "title": "東山光明×藤岡正明 『DoM』Special Live at COTTON CLUB",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3302,7 +3723,10 @@
       "title": "CHICO &amp; THE GYPSIES",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥11,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3317,7 +3741,10 @@
       "title": "CHICO &amp; THE GYPSIES",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥11,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3332,7 +3759,10 @@
       "title": "KENICHI TSUNODA BIG BAND LIVE at COTTON CLUB 2027",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "15:30",
+        "18:30"
+      ],
       "price": "¥7,700",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3365,7 +3795,10 @@
       "title": "CHICO &amp; THE GYPSIES",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥11,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3380,7 +3813,10 @@
       "title": "KENICHI TSUNODA BIG BAND LIVE at COTTON CLUB 2027",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "15:30",
+        "18:30"
+      ],
       "price": "¥7,700",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3413,7 +3849,10 @@
       "title": "CHICO &amp; THE GYPSIES",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥11,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3464,7 +3903,10 @@
       "title": "GORO ITO + PAULA MORELENBAUM + JAQUES MORELENBAUM with special guests LISA ONO (3.4 thu.), MIU SAKAMOTO (3.5 fri.)",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3497,7 +3939,10 @@
       "title": "GORO ITO + PAULA MORELENBAUM + JAQUES MORELENBAUM with special guests LISA ONO (3.4 thu.), MIU SAKAMOTO (3.5 fri.)",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3530,7 +3975,10 @@
       "title": "MAYA DELILAH",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3581,7 +4029,10 @@
       "title": "MAYA DELILAH",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3596,7 +4047,10 @@
       "title": "MAYA DELILAH",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3611,7 +4065,10 @@
       "title": "KURT ROSENWINKEL\"COVER ZONE\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3626,7 +4083,10 @@
       "title": "KURT ROSENWINKEL\"COVER ZONE\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3641,7 +4101,10 @@
       "title": "KURT ROSENWINKEL\"COVER ZONE\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥9,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3692,7 +4155,10 @@
       "title": "中林薫平オーケストラ",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥7,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3707,7 +4173,10 @@
       "title": "BILL CHARLAP &amp; RENEE ROSNES",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3740,7 +4209,10 @@
       "title": "BILL CHARLAP &amp; RENEE ROSNES",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3773,7 +4245,10 @@
       "title": "BILL CHARLAP &amp; RENEE ROSNES",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3788,7 +4263,10 @@
       "title": "BEN WENDEL : BaRcoDe",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3803,7 +4281,10 @@
       "title": "BEN WENDEL : BaRcoDe",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3818,7 +4299,10 @@
       "title": "BEN WENDEL : BaRcoDe",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3869,7 +4353,10 @@
       "title": "香坂みゆき ～50th Anniversary Live～",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "15:30",
+        "18:30"
+      ],
       "price": "¥10,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3920,19 +4407,19 @@
     "blue-note": {
       "ok": true,
       "count": 91,
-      "updatedAt": "2026-12-01T02:19:30.366Z",
+      "updatedAt": "2026-12-01T14:37:05.934Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 75,
-      "updatedAt": "2026-12-01T02:19:30.366Z",
+      "updatedAt": "2026-12-01T14:37:05.934Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 78,
-      "updatedAt": "2026-12-01T02:19:30.366Z",
+      "updatedAt": "2026-12-01T14:37:05.934Z",
       "error": null
     }
   }

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { mergeRefreshResults } from "../lib/event-store.js";
-import { parseClubMonth, venueDefinitions } from "../lib/scrapers.js";
+import { parseClubMonth, scrapeCottonClub, venueDefinitions } from "../lib/scrapers.js";
 
 const store = JSON.parse(
   await readFile(new URL("../data/events.json", import.meta.url), "utf8"),
@@ -142,4 +142,54 @@ test("club scraper supports the current schedule card markup", () => {
   assert.equal(events[0].title, "Modern Live in Tokyo");
   assert.equal(events[0].price, "¥9,000");
   assert.equal(events[0].url, "https://reserve.bluenote.co.jp/reserve/schedule/exec/123");
+});
+
+test("club scraper reads the official start times for each performance date", async (t) => {
+  const card = `
+    <a class="c-schedule-list-card" href="/reserve/schedule/exec/123"
+       data-schedule-modal-endpoint="/reserve/schedule/read_event_info/123">
+      <p class="c-schedule-list-card__title">Two Show Live</p>
+    </a>`;
+  const row = (days) => `
+    <div class="m-schedule-list__row">
+      <div class="m-schedule-list__date">
+        ${days.map((day) => `<span class="m-schedule-list__date-num">${day}</span>`).join("")}
+      </div>
+      ${card}
+    </div>`;
+  let month;
+  let detailRequests = 0;
+  t.mock.method(globalThis, "fetch", async (url) => {
+    const pathname = new URL(url).pathname;
+    if (pathname === "/reserve/schedule/read_event_info/123") {
+      detailRequests += 1;
+      return Response.json({
+        schedule_list: [
+          {
+            date_iso: `${month}-10`,
+            stages: [
+              { open_time: "6:30pm", start_time: "7:30pm", status: "sold_out" },
+              { open_time: "3:30pm", start_time: "4:30pm" },
+              { start_time: "16:30" },
+            ],
+          },
+          { date_iso: `${month}-11`, stages: [{ start_time: "8:30 pm" }] },
+        ],
+      });
+    }
+    const match = pathname.match(/^\/reserve\/schedule\/move\/(\d{4})(\d{2})$/);
+    assert.ok(match, `Unexpected URL: ${url}`);
+    if (month) return new Response("");
+    month = `${match[1]}-${match[2]}`;
+    return new Response(row([10, 11]) + row([12]));
+  });
+
+  const events = await scrapeCottonClub();
+
+  assert.equal(detailRequests, 1);
+  assert.deepEqual(events.map(({ date, shows }) => [date, shows]), [
+    [`${month}-10`, ["16:30", "19:30"]],
+    [`${month}-11`, ["20:30"]],
+    [`${month}-12`, []],
+  ]);
 });
