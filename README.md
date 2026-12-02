@@ -50,7 +50,7 @@ Cloudflare Pagesでは、ビルドコマンドを `npm run build`、出力ディ
 
 ## 検索流入と閲覧数の計測
 
-1. 本番反映後、Google Search Console の所有権を確認し、`https://tokyo-s-premium-live-experience.pages.dev/sitemap.xml` を送信します。
+1. Google Search Console の所有権確認には `index.html` の確認用メタタグを使います。本番用サイトマップは `https://tokyo-s-premium-live-experience.pages.dev/sitemap.xml` です。
 2. 公開前後の各28日間で、Cloudflare Web Analytics のページビューと参照元を比較します。Search Console では検索クリック・表示回数・CTRを、会場名と「東京」「ジャズ」「週末」の検索語、およびランディングページ別に確認します。
 3. 金曜の告知には継続して使える `/guide/weekend/` のリンクを使用します。告知文例は「今週末、東京で生演奏を聴くなら。ブルーノート東京・コットンクラブ・ビルボードライブ東京の公演を、日にちと開演時刻で見比べられます。」です。
 
