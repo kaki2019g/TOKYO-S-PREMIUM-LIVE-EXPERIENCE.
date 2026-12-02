@@ -3,6 +3,7 @@ import { readFile, stat } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { readEventStore, refreshEventStore } from "./lib/event-store.js";
+import { renderScheduleGuide, renderScheduleHome, renderSitemap, robotsTxt, scheduleGuides } from "./lib/schedule-guides.js";
 
 const rootDir = path.dirname(fileURLToPath(import.meta.url));
 const port = Number(process.env.PORT || 4173);
@@ -62,6 +63,7 @@ async function serveStatic(request, response, pathname) {
       "cache-control": extension === ".html" ? "no-cache" : "public, max-age=3600",
     });
     if (request.method === "HEAD") response.end();
+    else if (relativePath === "index.html") response.end(renderScheduleHome(await readFile(filePath, "utf8")));
     else response.end(await readFile(filePath));
   } catch {
     sendJson(response, 404, { error: "Not found" });
@@ -102,7 +104,26 @@ const server = createServer(async (request, response) => {
     return;
   }
 
-  await serveStatic(request, response, url.pathname);
+  const { pathname } = url;
+  const guidePath = pathname.endsWith("/") ? pathname : `${pathname}/`;
+  if (Object.hasOwn(scheduleGuides, guidePath)) {
+    if (guidePath !== pathname) {
+      response.writeHead(308, { location: `${guidePath}${url.search}` });
+      response.end();
+      return;
+    }
+    response.writeHead(200, { "content-type": mimeTypes[".html"], "cache-control": "no-cache" });
+    response.end(request.method === "HEAD" ? undefined : renderScheduleGuide(guidePath, await readEventStore()));
+    return;
+  }
+  if (pathname === "/robots.txt" || pathname === "/sitemap.xml") {
+    const robots = pathname === "/robots.txt";
+    response.writeHead(200, { "content-type": `${robots ? "text/plain" : "application/xml"}; charset=utf-8` });
+    response.end(request.method === "HEAD" ? undefined : robots ? robotsTxt : renderSitemap());
+    return;
+  }
+
+  await serveStatic(request, response, pathname);
 });
 
 server.listen(port, host, () => {

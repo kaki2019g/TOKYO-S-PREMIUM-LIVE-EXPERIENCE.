@@ -39,10 +39,20 @@ Cloudflare Pagesでは、ビルドコマンドを `npm run build`、出力ディ
 設定してください。画面は `data/events.json` を直接読み込むため、本番環境でNodeサーバーを
 常時稼働させる必要はありません。
 
+ビルドでは、キャッシュから会場別3ページと今週末の公演ページを静的HTMLとして生成します。
+週末は東京時間の土曜・日曜です。日曜に生成した場合は日曜分を表示します。
+本番ドメインを変える場合は `lib/schedule-guides.js` の `siteUrl` を更新してください。
+
 `.github/workflows/update-events.yml` は6時間ごと、およびGitHub Actions画面からの手動実行時に
 公演データを更新します。取得とテストに成功してデータが変更された場合だけ、`main` ブランチへ
 自動コミットします。公開用のUser-Agentは、GitHubリポジトリのActions variable
 `SCRAPER_USER_AGENT` にサイトURLと連絡先を含めて設定してください。
+
+## 検索流入と閲覧数の計測
+
+1. 本番反映後、Google Search Console の所有権を確認し、`https://tokyo-s-premium-live-experience.pages.dev/sitemap.xml` を送信します。
+2. 公開前後の各28日間で、Cloudflare Web Analytics のページビューと参照元を比較します。Search Console では検索クリック・表示回数・CTRを、会場名と「東京」「ジャズ」「週末」の検索語、およびランディングページ別に確認します。
+3. 金曜の告知には継続して使える `/guide/weekend/` のリンクを使用します。告知文例は「今週末、東京で生演奏を聴くなら。ブルーノート東京・コットンクラブ・ビルボードライブ東京の公演を、日にちと開演時刻で見比べられます。」です。
 
 ## 取得元
 

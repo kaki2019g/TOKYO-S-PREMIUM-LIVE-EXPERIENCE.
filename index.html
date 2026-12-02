@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="ブルーノート東京、コットンクラブ、ビルボードライブ東京の公演をまとめて探せるライブスケジュール"
+      content="東京でジャズや生演奏を聴きに行くなら。ブルーノート東京、コットンクラブ、ビルボードライブ東京の公演を、日付・会場・出演者でまとめて探せます。"
     />
-    <title>LIVE SCHEDULE | Tokyo Premium Live Guide</title>
+    <title>東京のジャズライブ・公演スケジュール3会場 | LIVE SCHEDULE</title>
+    <!-- search-and-share-metadata -->
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -72,15 +73,15 @@
       <section class="hero">
         <div class="hero-copy">
           <p class="section-label">TOKYO LIVE RESTAURANT GUIDE</p>
-          <h1>TOKYO’S<br />PREMIUM<br />LIVE EXPERIENCE.</h1>
+          <h1 class="hero-title-ja">東京のジャズライブ<br />公演スケジュール</h1>
           <p class="hero-description">
-            3つのプレミアムなステージ。<br />
-            今夜のライブスケジュールを一度にチェック。
+            ブルーノート東京、コットンクラブ、ビルボードライブ東京。<br />
+            3会場のジャズや生演奏を、日付・会場・出演者で探せます。
           </p>
-          <a class="outline-button" href="#schedule">
-            View Schedule
-            <span aria-hidden="true">→</span>
-          </a>
+          <div class="hero-actions">
+            <a class="outline-button" href="#schedule">公演カレンダー <span aria-hidden="true">→</span></a>
+            <a class="guide-link" href="./guide/weekend/">今週末の公演 <span aria-hidden="true">→</span></a>
+          </div>
         </div>
 
         <div class="venue-showcase" id="venues">
@@ -205,6 +206,15 @@
             <div class="event-list" id="event-list" aria-live="polite"></div>
           </div>
         </div>
+      </section>
+
+      <section class="guide-directory" aria-labelledby="guide-directory-title">
+        <h2 id="guide-directory-title">会場別の公演スケジュール</h2>
+        <ul>
+          <li><a href="./guide/blue-note-tokyo/">ブルーノート東京 <span aria-hidden="true">→</span></a></li>
+          <li><a href="./guide/cotton-club/">コットンクラブ <span aria-hidden="true">→</span></a></li>
+          <li><a href="./guide/billboard-live-tokyo/">ビルボードライブ東京 <span aria-hidden="true">→</span></a></li>
+        </ul>
       </section>
 
       <section class="about-section" id="about">

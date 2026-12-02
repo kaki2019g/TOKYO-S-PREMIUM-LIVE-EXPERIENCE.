@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import test from "node:test";
 import { mergeRefreshResults } from "../lib/event-store.js";
+import { renderScheduleGuide, renderSitemap, scheduleGuides, siteUrl } from "../lib/schedule-guides.js";
 import { parseClubMonth, scrapeCottonClub, venueDefinitions } from "../lib/scrapers.js";
 
 const store = JSON.parse(
@@ -36,6 +37,39 @@ test("normalized events expose the fields required by the UI", () => {
 test("event ids are unique", () => {
   const ids = store.events.map((event) => event.id);
   assert.equal(new Set(ids).size, ids.length);
+});
+
+test("weekend guide changes at Tokyo midnight and escapes external event content", () => {
+  const events = ["2026-12-05", "2026-12-06", "2026-12-07"].map((date) => ({
+    date, venue: "blue-note", title: "Jazz <Tokyo>", shows: ["18:00"],
+    url: "https://www.example.com/show?a=1&b=2",
+  }));
+  const payload = { events, venues: {} };
+  const saturday = renderScheduleGuide("/guide/weekend/", payload, new Date("2026-12-05T14:59:59Z"));
+  assert.match(saturday, /datetime="2026-12-05"/);
+  assert.match(saturday, /datetime="2026-12-06"/);
+  assert.doesNotMatch(saturday, /datetime="2026-12-07"/);
+  assert.match(saturday, /Jazz &lt;Tokyo&gt;/);
+  assert.match(saturday, /show\?a=1&amp;b=2/);
+
+  const sunday = renderScheduleGuide("/guide/weekend/", payload, new Date("2026-12-05T15:00:00Z"));
+  assert.doesNotMatch(sunday, /datetime="2026-12-05"/);
+  assert.match(sunday, /datetime="2026-12-06"/);
+});
+
+test("venue guides show only their upcoming events and use sitemap canonical URLs", () => {
+  const buildTime = new Date("2026-12-01T15:00:00Z");
+  const sitemap = renderSitemap();
+  assert.ok(sitemap.includes(`<loc>${siteUrl}</loc>`));
+  for (const [pathname, guide] of Object.entries(scheduleGuides)) {
+    const url = new URL(pathname, siteUrl).href;
+    assert.ok(sitemap.includes(`<loc>${url}</loc>`));
+    const html = renderScheduleGuide(pathname, store, buildTime);
+    assert.ok(html.includes(`<link rel="canonical" href="${url}"`));
+    if (!guide.venue) continue;
+    const expected = store.events.filter(({ date, venue }) => date >= "2026-12-02" && venue === guide.venue);
+    assert.equal(html.match(/<li class="guide-event">/g)?.length || 0, expected.length);
+  }
 });
 
 test("an empty scraper result keeps the previous venue cache", () => {

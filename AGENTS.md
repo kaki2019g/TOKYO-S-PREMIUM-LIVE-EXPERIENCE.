@@ -20,6 +20,7 @@
 | `server.js` | 静的ファイル配信、イベント API、定期更新の起動 |
 | `lib/scrapers.js` | 3 会場の取得、解析、共通イベント形式への正規化 |
 | `lib/event-store.js` | 会場ごとの更新、失敗時のキャッシュ維持、重複排除、原子的な JSON 保存 |
+| `lib/schedule-guides.js` | 会場別・週末の公演HTML、正規URL、共有メタデータ、サイトマップの生成 |
 | `scripts/scrape.js` | 手動データ更新用 CLI |
 | `scripts/build.js` | Cloudflare Pages向けの静的公開ファイルを `dist` に生成 |
 | `scripts/commit-and-push.js` | リモートをリベース形式で取り込み、変更をコミットしてプッシュ |
@@ -63,6 +64,7 @@ npm run push         # pull --rebase、コミット、再度pull、pushを順に
 3. 保存時は `data/events.json.tmp` に書いてから rename し、不完全な JSON が見えないようにします。同時更新は共有 Promise でまとめられます。
 4. フロントエンドは `./data/events.json` を直接読みます。`server.js` の `GET /api/events` はローカル利用や外部クライアントとの互換用です。
 5. `app.js` は取得した全件をメモリ上で日付、月、会場、検索語により絞り込み、DOM を再描画します。
+6. ビルド時に、会場別3ページと週末の公演ページ、`robots.txt`、`sitemap.xml` を `dist` に生成します。ローカルサーバーでは同じページをキャッシュから描画します。正規URLのドメインは `lib/schedule-guides.js` の `siteUrl` で管理します。
 
 イベントを追加・変更する場合は、少なくとも次の共通フィールドを維持してください。
 
