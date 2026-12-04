@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:34:49.511Z",
+  "updatedAt": "2026-12-04T07:59:06.033Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -122,10 +122,7 @@
       "title": "SAI \"FLOW TONES 26\"",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥7,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -140,10 +137,7 @@
       "title": "高岡早紀 Birthday Premium Live 2026",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥8,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -199,7 +193,7 @@
         "20:30"
       ],
       "price": "¥10,500〜",
-      "availability": "SOLD OUT",
+      "availability": "販売終了",
       "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21685/top/top_ev-21685_1_1788922897.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21685&date=2026-12-04",
@@ -210,7 +204,7 @@
       "date": "2026-12-05",
       "venue": "billboard",
       "title": "Jeremy Quartus (Nulbarich)",
-      "subtitle": "Been a Minute",
+      "subtitle": "Self-Cover Concert \"Been a Minute\" @Billboard Live TOKYO",
       "genre": "",
       "shows": [
         "16:00",
@@ -219,7 +213,7 @@
       "price": "¥8,300〜",
       "availability": "SOLD OUT",
       "availabilityType": "sold-out",
-      "image": "https://www.billboard-live.com/public/event_img/ev-21590/top/top_ev-21590_1_1783935140.jpeg",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21590/top/top_ev-21590_1_1796298299.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21590&date=2026-12-05",
       "source": "https://www.billboard-live.com/tokyo"
     },
@@ -504,8 +498,8 @@
         "20:00"
       ],
       "price": "¥14,300〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21725/top/top_ev-21725_1_1790920389.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21725&date=2026-12-10",
       "source": "https://www.billboard-live.com/tokyo"
@@ -522,8 +516,8 @@
         "20:30"
       ],
       "price": "¥9,200〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21546/top/top_ev-21544_1_1782182172.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21546&date=2026-12-11",
       "source": "https://www.billboard-live.com/tokyo"
@@ -1095,8 +1089,8 @@
         "20:30"
       ],
       "price": "¥12,400〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21657/top/top_ev-21657_1_1788219976.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-21",
       "source": "https://www.billboard-live.com/tokyo"
@@ -2503,6 +2497,24 @@
       "source": "https://www.billboard-live.com/tokyo"
     },
     {
+      "id": "blue-note-2027-01-22-bobby sparks ii",
+      "date": "2027-01-22",
+      "venue": "blue-note",
+      "title": "BOBBY SPARKS II",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
+      "price": "¥8,800",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4050.jpg",
+      "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4050",
+      "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
       "id": "cotton-club-2027-01-22-the messthetics and james brandon lewis",
       "date": "2027-01-22",
       "venue": "cotton-club",
@@ -2537,6 +2549,24 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21646/top/top_ev-21646_1_1787032867.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21646&date=2027-01-22",
       "source": "https://www.billboard-live.com/tokyo"
+    },
+    {
+      "id": "blue-note-2027-01-23-bobby sparks ii",
+      "date": "2027-01-23",
+      "venue": "blue-note",
+      "title": "BOBBY SPARKS II",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
+      "price": "¥8,800",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4050.jpg",
+      "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4050",
+      "source": "https://www.bluenote.co.jp/jp/"
     },
     {
       "id": "billboard-ev-21693-2027-01-23",
@@ -3222,6 +3252,24 @@
       "source": "https://www.cottonclubjapan.co.jp/jp/"
     },
     {
+      "id": "blue-note-2027-02-09-makoto ozone trio trinfinity",
+      "date": "2027-02-09",
+      "venue": "blue-note",
+      "title": "MAKOTO OZONE trio TRiNFiNiTY",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
+      "price": "¥9,500",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4033.jpg",
+      "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4033",
+      "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
       "id": "cotton-club-2027-02-10-dolphin hyperspace featuring luke titus",
       "date": "2027-02-10",
       "venue": "cotton-club",
@@ -3238,6 +3286,24 @@
       "image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5793.jpg",
       "url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5793",
       "source": "https://www.cottonclubjapan.co.jp/jp/"
+    },
+    {
+      "id": "blue-note-2027-02-10-makoto ozone trio trinfinity",
+      "date": "2027-02-10",
+      "venue": "blue-note",
+      "title": "MAKOTO OZONE trio TRiNFiNiTY",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
+      "price": "¥9,500",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4033.jpg",
+      "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4033",
+      "source": "https://www.bluenote.co.jp/jp/"
     },
     {
       "id": "blue-note-2027-02-11-molly tuttle + ketch secor (of old crow medicine show)",
@@ -3464,8 +3530,8 @@
         "20:30"
       ],
       "price": "¥9,900〜",
-      "availability": "販売開始前",
-      "availabilityType": "upcoming",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21824/top/top_ev-21822_1_1794385973.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21824&date=2027-02-16",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4353,6 +4419,42 @@
       "source": "https://www.bluenote.co.jp/jp/"
     },
     {
+      "id": "billboard-ev-21864-2027-03-23",
+      "date": "2027-03-23",
+      "venue": "billboard",
+      "title": "Pete Roth Trio featuring Bill Bruford",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "17:30",
+        "20:30"
+      ],
+      "price": "¥9,500〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21864/top/top_ev-21864_1_1795597313.png",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21864&date=2027-03-23",
+      "source": "https://www.billboard-live.com/tokyo"
+    },
+    {
+      "id": "billboard-ev-21864-2027-03-24",
+      "date": "2027-03-24",
+      "venue": "billboard",
+      "title": "Pete Roth Trio featuring Bill Bruford",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "17:30",
+        "20:30"
+      ],
+      "price": "¥9,500〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21864/top/top_ev-21864_1_1795597313.png",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21864&date=2027-03-24",
+      "source": "https://www.billboard-live.com/tokyo"
+    },
+    {
       "id": "billboard-ev-21842-2027-04-02",
       "date": "2027-04-02",
       "venue": "billboard",
@@ -4387,6 +4489,96 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21873/top/top_ev-21873_1_1796008903.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21873&date=2027-04-04",
       "source": "https://www.billboard-live.com/tokyo"
+    },
+    {
+      "id": "blue-note-2027-04-08-bill evans &amp; the vansband allstars with special guest robben ford \"voices in the room\" featuring steve weingart, james genus &amp; dave weckl",
+      "date": "2027-04-08",
+      "venue": "blue-note",
+      "title": "BILL EVANS &amp; THE VANSBAND ALLSTARS with special guest ROBBEN FORD \"Voices in the Room\" featuring Steve Weingart, James Genus &amp; Dave Weckl",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
+      "price": "¥11,800",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4049.jpg",
+      "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4049",
+      "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
+      "id": "blue-note-2027-04-09-bill evans &amp; the vansband allstars with special guest robben ford \"voices in the room\" featuring steve weingart, james genus &amp; dave weckl",
+      "date": "2027-04-09",
+      "venue": "blue-note",
+      "title": "BILL EVANS &amp; THE VANSBAND ALLSTARS with special guest ROBBEN FORD \"Voices in the Room\" featuring Steve Weingart, James Genus &amp; Dave Weckl",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
+      "price": "¥11,800",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4049.jpg",
+      "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4049",
+      "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
+      "id": "billboard-ev-21881-2027-04-09",
+      "date": "2027-04-09",
+      "venue": "billboard",
+      "title": "織田哲郎",
+      "subtitle": "『幻奏夜XI』",
+      "genre": "※全席プレイヤー風マグネット付き",
+      "shows": [
+        "17:30",
+        "20:30"
+      ],
+      "price": "¥9,500〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21881/top/top_ev-21881_1_1796354527.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21881&date=2027-04-09",
+      "source": "https://www.billboard-live.com/tokyo"
+    },
+    {
+      "id": "blue-note-2027-04-10-bill evans &amp; the vansband allstars with special guest robben ford \"voices in the room\" featuring steve weingart, james genus &amp; dave weckl",
+      "date": "2027-04-10",
+      "venue": "blue-note",
+      "title": "BILL EVANS &amp; THE VANSBAND ALLSTARS with special guest ROBBEN FORD \"Voices in the Room\" featuring Steve Weingart, James Genus &amp; Dave Weckl",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
+      "price": "¥11,800",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4049.jpg",
+      "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4049",
+      "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
+      "id": "blue-note-2027-04-11-bill evans &amp; the vansband allstars with special guest robben ford \"voices in the room\" featuring steve weingart, james genus &amp; dave weckl",
+      "date": "2027-04-11",
+      "venue": "blue-note",
+      "title": "BILL EVANS &amp; THE VANSBAND ALLSTARS with special guest ROBBEN FORD \"Voices in the Room\" featuring Steve Weingart, James Genus &amp; Dave Weckl",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
+      "price": "¥11,800",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4049.jpg",
+      "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4049",
+      "source": "https://www.bluenote.co.jp/jp/"
     },
     {
       "id": "cotton-club-2027-04-17-香坂みゆき ～50th anniversary live～",
@@ -4448,20 +4640,20 @@
   "sources": {
     "blue-note": {
       "ok": true,
-      "count": 91,
-      "updatedAt": "2026-12-03T07:34:49.511Z",
+      "count": 99,
+      "updatedAt": "2026-12-04T07:59:06.033Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 77,
-      "updatedAt": "2026-12-03T07:34:49.511Z",
+      "updatedAt": "2026-12-04T07:59:06.033Z",
       "error": null
     },
     "billboard": {
       "ok": true,
-      "count": 79,
-      "updatedAt": "2026-12-03T07:34:49.511Z",
+      "count": 82,
+      "updatedAt": "2026-12-04T07:59:06.033Z",
       "error": null
     }
   }
