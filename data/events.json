@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:55:39.873Z",
+  "updatedAt": "2026-12-05T20:35:30.069Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -170,10 +170,7 @@
       "title": "SOIL&amp;\"PIMP\"SESSIONS YEAR-END SPECIAL LIVE 2026 IN TOKYO「SO il WHAT」",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -242,10 +239,7 @@
       "title": "SOIL&amp;\"PIMP\"SESSIONS YEAR-END SPECIAL LIVE 2026 IN TOKYO「SO il WHAT」",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3101,8 +3095,8 @@
         "20:30"
       ],
       "price": "¥9,300〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21771/top/top_ev-21771_1_1792668716.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21771&date=2027-02-05",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4641,19 +4635,19 @@
     "blue-note": {
       "ok": true,
       "count": 99,
-      "updatedAt": "2026-12-05T07:55:39.873Z",
+      "updatedAt": "2026-12-05T20:35:30.069Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 77,
-      "updatedAt": "2026-12-05T07:55:39.873Z",
+      "updatedAt": "2026-12-05T20:35:30.069Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 82,
-      "updatedAt": "2026-12-05T07:55:39.873Z",
+      "updatedAt": "2026-12-05T20:35:30.069Z",
       "error": null
     }
   }
