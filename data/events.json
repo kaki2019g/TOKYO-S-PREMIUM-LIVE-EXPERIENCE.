@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:41:27.097Z",
+  "updatedAt": "2026-12-06T20:37:00.663Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -510,8 +510,8 @@
         "20:30"
       ],
       "price": "¥9,200〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21546/top/top_ev-21544_1_1782182172.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21546&date=2026-12-11",
       "source": "https://www.billboard-live.com/tokyo"
@@ -1335,8 +1335,8 @@
         "19:00"
       ],
       "price": "¥13,000〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21612/top/top_ev-21610_1_1784865981.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
       "source": "https://www.billboard-live.com/tokyo"
@@ -3095,8 +3095,8 @@
         "20:30"
       ],
       "price": "¥9,300〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21771/top/top_ev-21771_1_1792668716.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21771&date=2027-02-05",
       "source": "https://www.billboard-live.com/tokyo"
@@ -3405,6 +3405,24 @@
       "image": "https://reserve.bluenote.co.jp/reserve/img/event/4041.jpg",
       "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4041",
       "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
+      "id": "billboard-ev-21883-2027-02-13",
+      "date": "2027-02-13",
+      "venue": "billboard",
+      "title": "ONCE Billboard Live ～Moments2027～",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "16:00",
+        "19:00"
+      ],
+      "price": "¥9,000〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21883/top/top_ev-21883_1_1796449686.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21883&date=2027-02-13",
+      "source": "https://www.billboard-live.com/tokyo"
     },
     {
       "id": "cotton-club-2027-02-14-\"be my valentine\" an evening of love songs with brenna whitaker",
@@ -4635,19 +4653,19 @@
     "blue-note": {
       "ok": true,
       "count": 99,
-      "updatedAt": "2026-12-06T07:41:27.097Z",
+      "updatedAt": "2026-12-06T20:37:00.663Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 77,
-      "updatedAt": "2026-12-06T07:41:27.097Z",
+      "updatedAt": "2026-12-06T20:37:00.663Z",
       "error": null
     },
     "billboard": {
       "ok": true,
-      "count": 82,
-      "updatedAt": "2026-12-06T07:41:27.097Z",
+      "count": 83,
+      "updatedAt": "2026-12-06T20:37:00.663Z",
       "error": null
     }
   }
