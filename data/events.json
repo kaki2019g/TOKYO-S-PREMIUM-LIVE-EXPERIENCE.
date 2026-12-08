@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:09:47.994Z",
+  "updatedAt": "2026-12-08T18:38:23.256Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -266,10 +266,7 @@
       "title": "LEE RITENOUR",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -299,10 +296,7 @@
       "title": "LEE RITENOUR",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -332,10 +326,7 @@
       "title": "\"CINEMA SONGBOOK\" directed by SHU KANEMATSU",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -355,8 +346,8 @@
         "20:30"
       ],
       "price": "¥12,300〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売終了",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21727/top/top_ev-21727_1_1790735619.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21727&date=2026-12-08",
       "source": "https://www.billboard-live.com/tokyo"
@@ -368,10 +359,7 @@
       "title": "LEE RITENOUR",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -499,8 +487,8 @@
         "20:30"
       ],
       "price": "¥9,200〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21546/top/top_ev-21544_1_1782182172.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21546&date=2026-12-11",
       "source": "https://www.billboard-live.com/tokyo"
@@ -1126,8 +1114,8 @@
         "20:30"
       ],
       "price": "¥12,400〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21657/top/top_ev-21657_1_1788219976.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-22",
       "source": "https://www.billboard-live.com/tokyo"
@@ -3210,8 +3198,8 @@
         "20:30"
       ],
       "price": "¥8,500〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売開始前",
+      "availabilityType": "upcoming",
       "image": "https://www.billboard-live.com/public/event_img/ev-21873/top/top_ev-21873_1_1796008903.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21873&date=2027-02-08",
       "source": "https://www.billboard-live.com/tokyo"
@@ -3251,6 +3239,24 @@
       "image": "https://reserve.bluenote.co.jp/reserve/img/event/4033.jpg",
       "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4033",
       "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
+      "id": "billboard-ev-21878-2027-02-09",
+      "date": "2027-02-09",
+      "venue": "billboard",
+      "title": "Stick Men Tony Levin, Pat Mastelotto and Markus Reuter",
+      "subtitle": "【追加公演】",
+      "genre": "",
+      "shows": [
+        "17:30",
+        "20:30"
+      ],
+      "price": "¥9,300〜",
+      "availability": "販売開始前",
+      "availabilityType": "upcoming",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21878/top/top_ev-21878_1_1796282508.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21878&date=2027-02-09",
+      "source": "https://www.billboard-live.com/tokyo"
     },
     {
       "id": "cotton-club-2027-02-10-dolphin hyperspace featuring luke titus",
@@ -3354,8 +3360,8 @@
         "21:00"
       ],
       "price": "¥6,000〜",
-      "availability": "販売開始前",
-      "availabilityType": "upcoming",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21829/top/top_ev-21828_1_1794536143.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21829&date=2027-02-12",
       "source": "https://www.billboard-live.com/tokyo"
@@ -3837,8 +3843,8 @@
         "21:00"
       ],
       "price": "¥7,300〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売開始前",
+      "availabilityType": "upcoming",
       "image": "https://www.billboard-live.com/public/event_img/ev-21877/top/top_ev-21877_1_1796281879.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21877&date=2027-02-26",
       "source": "https://www.billboard-live.com/tokyo"
@@ -3999,8 +4005,8 @@
         "20:30"
       ],
       "price": "¥8,800〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売開始前",
+      "availabilityType": "upcoming",
       "image": "https://www.billboard-live.com/public/event_img/ev-21794/top/top_ev-21794_1_1793608384.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21794&date=2027-03-02",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4035,8 +4041,8 @@
         "20:30"
       ],
       "price": "¥8,800〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売開始前",
+      "availabilityType": "upcoming",
       "image": "https://www.billboard-live.com/public/event_img/ev-21794/top/top_ev-21794_1_1793608384.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21794&date=2027-03-04",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4485,8 +4491,8 @@
         "18:00"
       ],
       "price": "¥8,500〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売開始前",
+      "availabilityType": "upcoming",
       "image": "https://www.billboard-live.com/public/event_img/ev-21873/top/top_ev-21873_1_1796008903.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21873&date=2027-04-04",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4562,6 +4568,24 @@
       "image": "https://reserve.bluenote.co.jp/reserve/img/event/4049.jpg",
       "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4049",
       "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
+      "id": "billboard-ev-21887-2027-04-10",
+      "date": "2027-04-10",
+      "venue": "billboard",
+      "title": "luv Billboard Live Tour 2027",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
+      "price": "¥7,000〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21887/top/top_ev-21887_1_1796697569.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21887&date=2027-04-10",
+      "source": "https://www.billboard-live.com/tokyo"
     },
     {
       "id": "blue-note-2027-04-11-bill evans &amp; the vansband allstars with special guest robben ford \"voices in the room\" featuring steve weingart, james genus &amp; dave weckl",
@@ -4642,19 +4666,19 @@
     "blue-note": {
       "ok": true,
       "count": 99,
-      "updatedAt": "2026-12-08T02:09:47.994Z",
+      "updatedAt": "2026-12-08T18:38:23.256Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 77,
-      "updatedAt": "2026-12-08T02:09:47.994Z",
+      "updatedAt": "2026-12-08T18:38:23.256Z",
       "error": null
     },
     "billboard": {
       "ok": true,
-      "count": 83,
-      "updatedAt": "2026-12-08T02:09:47.994Z",
+      "count": 85,
+      "updatedAt": "2026-12-08T18:38:23.256Z",
       "error": null
     }
   }
