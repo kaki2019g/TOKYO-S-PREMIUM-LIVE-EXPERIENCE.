@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:23:20.949Z",
+  "updatedAt": "2026-12-08T02:09:47.994Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -152,10 +152,7 @@
       "title": "Music and Bullet Ⅱ",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -221,10 +218,7 @@
       "title": "Music and Bullet Ⅱ",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -290,10 +284,7 @@
       "title": "Music and Bullet Ⅱ",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -326,9 +317,7 @@
       "title": "Music and Bullet Ⅱ",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -492,8 +481,8 @@
         "20:00"
       ],
       "price": "¥14,300〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21725/top/top_ev-21725_1_1790920389.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21725&date=2026-12-10",
       "source": "https://www.billboard-live.com/tokyo"
@@ -1909,8 +1898,8 @@
         "20:00"
       ],
       "price": "¥11,600〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21747/top/top_ev-21747_1_1792030131.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21747&date=2027-01-10",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4653,19 +4642,19 @@
     "blue-note": {
       "ok": true,
       "count": 99,
-      "updatedAt": "2026-12-07T08:23:20.949Z",
+      "updatedAt": "2026-12-08T02:09:47.994Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 77,
-      "updatedAt": "2026-12-07T08:23:20.949Z",
+      "updatedAt": "2026-12-08T02:09:47.994Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 83,
-      "updatedAt": "2026-12-07T08:23:20.949Z",
+      "updatedAt": "2026-12-08T02:09:47.994Z",
       "error": null
     }
   }
