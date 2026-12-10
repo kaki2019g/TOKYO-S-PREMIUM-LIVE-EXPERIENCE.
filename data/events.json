@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:33:50.003Z",
+  "updatedAt": "2026-12-10T03:12:04.017Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -392,10 +392,7 @@
       "title": "Rei presents \"JAM! JAM! JAM!\" 2026",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥7,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -410,10 +407,7 @@
       "title": "TADATAKA UNNO TRIO",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥6,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -487,8 +481,8 @@
         "20:30"
       ],
       "price": "¥9,200〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21546/top/top_ev-21544_1_1782182172.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21546&date=2026-12-11",
       "source": "https://www.billboard-live.com/tokyo"
@@ -3555,8 +3549,8 @@
         "20:30"
       ],
       "price": "¥6,500〜",
-      "availability": "販売開始前",
-      "availabilityType": "upcoming",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21860/top/top_ev-21860_1_1795588266.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21860&date=2027-02-17",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4720,19 +4714,19 @@
     "blue-note": {
       "ok": true,
       "count": 99,
-      "updatedAt": "2026-12-09T11:33:50.003Z",
+      "updatedAt": "2026-12-10T03:12:04.017Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 80,
-      "updatedAt": "2026-12-09T11:33:50.003Z",
+      "updatedAt": "2026-12-10T03:12:04.017Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 85,
-      "updatedAt": "2026-12-09T11:33:50.003Z",
+      "updatedAt": "2026-12-10T03:12:04.017Z",
       "error": null
     }
   }
