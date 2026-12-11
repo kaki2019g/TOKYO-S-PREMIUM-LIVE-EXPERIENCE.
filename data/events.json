@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:55:14.152Z",
+  "updatedAt": "2026-12-11T15:15:10.097Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -422,10 +422,7 @@
       "title": "KAZUKI KATO TREASURE BOX 2026 - MAN TO MAN3 -",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥10,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -478,7 +475,7 @@
         "20:30"
       ],
       "price": "¥9,200〜",
-      "availability": "SOLD OUT",
+      "availability": "販売終了",
       "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21546/top/top_ev-21544_1_1782182172.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21546&date=2026-12-11",
@@ -491,10 +488,7 @@
       "title": "KAZUKI KATO TREASURE BOX 2026 - MAN TO MAN3 -",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "15:30",
-        "18:30"
-      ],
+      "shows": [],
       "price": "¥10,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3063,8 +3057,8 @@
         "20:30"
       ],
       "price": "¥9,300〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21771/top/top_ev-21771_1_1792668716.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21771&date=2027-02-05",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4255,6 +4249,24 @@
       "source": "https://www.bluenote.co.jp/jp/"
     },
     {
+      "id": "billboard-ev-21896-2027-03-11",
+      "date": "2027-03-11",
+      "venue": "billboard",
+      "title": "加藤ミリヤ 歌の会 Vol.7 PREMIUM LIVE 2027",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "17:30",
+        "20:30"
+      ],
+      "price": "¥7,900〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21896/top/top_ev-21896_1_1796964048.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21896&date=2027-03-11",
+      "source": "https://www.billboard-live.com/tokyo"
+    },
+    {
       "id": "blue-note-2027-03-12-kurt rosenwinkel\"cover zone\"",
       "date": "2027-03-12",
       "venue": "blue-note",
@@ -4271,6 +4283,24 @@
       "image": "https://reserve.bluenote.co.jp/reserve/img/event/4047.jpg",
       "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4047",
       "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
+      "id": "billboard-ev-21896-2027-03-12",
+      "date": "2027-03-12",
+      "venue": "billboard",
+      "title": "加藤ミリヤ 歌の会 Vol.7 PREMIUM LIVE 2027",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "17:30",
+        "20:30"
+      ],
+      "price": "¥7,900〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21896/top/top_ev-21896_1_1796964048.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21896&date=2027-03-12",
+      "source": "https://www.billboard-live.com/tokyo"
     },
     {
       "id": "blue-note-2027-03-13-kurt rosenwinkel\"cover zone\"",
@@ -4811,6 +4841,42 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21845/top/top_ev-21845_1_1795001134.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21845&date=2027-04-24",
       "source": "https://www.billboard-live.com/tokyo"
+    },
+    {
+      "id": "billboard-ev-21867-2027-05-01",
+      "date": "2027-05-01",
+      "venue": "billboard",
+      "title": "Eric Johnson - Tones of Blue 2027 Tour",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "16:00",
+        "19:00"
+      ],
+      "price": "¥12,300〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21867/top/top_ev-21867_1_1796185278.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21867&date=2027-05-01",
+      "source": "https://www.billboard-live.com/tokyo"
+    },
+    {
+      "id": "billboard-ev-21867-2027-05-02",
+      "date": "2027-05-02",
+      "venue": "billboard",
+      "title": "Eric Johnson - Tones of Blue 2027 Tour",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "16:00",
+        "19:00"
+      ],
+      "price": "¥12,300〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21867/top/top_ev-21867_1_1796185278.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21867&date=2027-05-02",
+      "source": "https://www.billboard-live.com/tokyo"
     }
   ],
   "venues": {
@@ -4837,19 +4903,19 @@
     "blue-note": {
       "ok": true,
       "count": 106,
-      "updatedAt": "2026-12-10T22:55:14.152Z",
+      "updatedAt": "2026-12-11T15:15:10.097Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 80,
-      "updatedAt": "2026-12-10T22:55:14.152Z",
+      "updatedAt": "2026-12-11T15:15:10.097Z",
       "error": null
     },
     "billboard": {
       "ok": true,
-      "count": 85,
-      "updatedAt": "2026-12-10T22:55:14.152Z",
+      "count": 89,
+      "updatedAt": "2026-12-11T15:15:10.097Z",
       "error": null
     }
   }
