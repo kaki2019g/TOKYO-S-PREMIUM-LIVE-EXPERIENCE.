@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:40:38.118Z",
+  "updatedAt": "2026-12-13T04:33:36.811Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -557,10 +557,7 @@
       "title": "松本伊代 早見優 SWEET WINTER ～Yesterday Once More～",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "15:00",
-        "18:00"
-      ],
+      "shows": [],
       "price": "¥15,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -937,8 +934,8 @@
         "19:00"
       ],
       "price": "¥12,400〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21657/top/top_ev-21657_1_1788219976.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-19",
       "source": "https://www.billboard-live.com/tokyo"
@@ -1297,8 +1294,8 @@
         "19:00"
       ],
       "price": "¥13,000〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21612/top/top_ev-21610_1_1784865981.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
       "source": "https://www.billboard-live.com/tokyo"
@@ -2608,8 +2605,8 @@
         "20:30"
       ],
       "price": "¥9,900〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21789/top/top_ev-21789_1_1793156046.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21789&date=2027-01-25",
       "source": "https://www.billboard-live.com/tokyo"
@@ -3124,10 +3121,7 @@
       "title": "伊東たけし メロウ・マッドネス・セプテット \"Luxury Night 2027\"",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3160,10 +3154,7 @@
       "title": "伊東たけし メロウ・マッドネス・セプテット \"Luxury Night 2027\"",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3286,10 +3277,7 @@
       "title": "MOLLY TUTTLE + KETCH SECOR (of Old Crow Medicine Show)",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3322,10 +3310,7 @@
       "title": "MOLLY TUTTLE + KETCH SECOR (of Old Crow Medicine Show)",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -4903,19 +4888,19 @@
     "blue-note": {
       "ok": true,
       "count": 106,
-      "updatedAt": "2026-12-12T09:40:38.118Z",
+      "updatedAt": "2026-12-13T04:33:36.811Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 80,
-      "updatedAt": "2026-12-12T09:40:38.118Z",
+      "updatedAt": "2026-12-13T04:33:36.811Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 89,
-      "updatedAt": "2026-12-12T09:40:38.118Z",
+      "updatedAt": "2026-12-13T04:33:36.811Z",
       "error": null
     }
   }
