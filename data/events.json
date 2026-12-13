@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:33:36.811Z",
+  "updatedAt": "2026-12-13T21:46:47.499Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -503,10 +503,7 @@
       "title": "TANK AND THE BANGAS：The Last Balloon Tour",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -539,10 +536,7 @@
       "title": "TANK AND THE BANGAS：The Last Balloon Tour",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -572,10 +566,7 @@
       "title": "TANK AND THE BANGAS：The Last Balloon Tour",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -613,7 +604,7 @@
         "19:00"
       ],
       "price": "¥12,300〜",
-      "availability": "SOLD OUT",
+      "availability": "販売終了",
       "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21692/top/top_ev-21692_1_1789373686.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21692&date=2026-12-13",
@@ -1294,8 +1285,8 @@
         "19:00"
       ],
       "price": "¥13,000〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21612/top/top_ev-21610_1_1784865981.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
       "source": "https://www.billboard-live.com/tokyo"
@@ -1348,8 +1339,8 @@
         "19:00"
       ],
       "price": "¥13,000〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21612/top/top_ev-21610_1_1784865981.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
       "source": "https://www.billboard-live.com/tokyo"
@@ -3121,7 +3112,10 @@
       "title": "伊東たけし メロウ・マッドネス・セプテット \"Luxury Night 2027\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3154,7 +3148,10 @@
       "title": "伊東たけし メロウ・マッドネス・セプテット \"Luxury Night 2027\"",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3277,7 +3274,10 @@
       "title": "MOLLY TUTTLE + KETCH SECOR (of Old Crow Medicine Show)",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3310,7 +3310,10 @@
       "title": "MOLLY TUTTLE + KETCH SECOR (of Old Crow Medicine Show)",
       "subtitle": "",
       "genre": "",
-      "shows": [],
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -3674,6 +3677,24 @@
       "image": "https://reserve.bluenote.co.jp/reserve/img/event/4043.jpg",
       "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4043",
       "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
+      "id": "billboard-ev-21898-2027-02-20",
+      "date": "2027-02-20",
+      "venue": "billboard",
+      "title": "江﨑文武",
+      "subtitle": "AYATAKE EZAKI ELECTRONICS SET URBAN STRUCTURE",
+      "genre": "",
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
+      "price": "¥8,000〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21898/top/top_ev-21897_1_1796965825.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21898&date=2027-02-20",
+      "source": "https://www.billboard-live.com/tokyo"
     },
     {
       "id": "billboard-ev-21785-2027-02-22",
@@ -4888,19 +4909,19 @@
     "blue-note": {
       "ok": true,
       "count": 106,
-      "updatedAt": "2026-12-13T04:33:36.811Z",
+      "updatedAt": "2026-12-13T21:46:47.499Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 80,
-      "updatedAt": "2026-12-13T04:33:36.811Z",
+      "updatedAt": "2026-12-13T21:46:47.499Z",
       "error": null
     },
     "billboard": {
       "ok": true,
-      "count": 89,
-      "updatedAt": "2026-12-13T04:33:36.811Z",
+      "count": 90,
+      "updatedAt": "2026-12-13T21:46:47.499Z",
       "error": null
     }
   }
