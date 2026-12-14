@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:46:47.499Z",
+  "updatedAt": "2026-12-14T14:18:31.686Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -640,8 +640,8 @@
         "20:30"
       ],
       "price": "¥6,500〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売終了",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21688/top/top_ev-21688_1_1789008560.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21688&date=2026-12-14",
       "source": "https://www.billboard-live.com/tokyo"
@@ -1033,8 +1033,8 @@
         "20:30"
       ],
       "price": "¥12,400〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21657/top/top_ev-21657_1_1788219976.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-21",
       "source": "https://www.billboard-live.com/tokyo"
@@ -1339,8 +1339,8 @@
         "19:00"
       ],
       "price": "¥13,000〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21612/top/top_ev-21610_1_1784865981.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-27",
       "source": "https://www.billboard-live.com/tokyo"
@@ -3232,6 +3232,24 @@
       "source": "https://www.billboard-live.com/tokyo"
     },
     {
+      "id": "billboard-ev-21891-2027-02-10",
+      "date": "2027-02-10",
+      "venue": "billboard",
+      "title": "3House Bandset Live Tour 「Dear.」",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "18:00",
+        "21:00"
+      ],
+      "price": "¥10,500〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21891/top/top_ev-21891_1_1796878597.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21891&date=2027-02-10",
+      "source": "https://www.billboard-live.com/tokyo"
+    },
+    {
       "id": "cotton-club-2027-02-10-dolphin hyperspace featuring luke titus",
       "date": "2027-02-10",
       "venue": "cotton-club",
@@ -4309,6 +4327,24 @@
       "source": "https://www.billboard-live.com/tokyo"
     },
     {
+      "id": "billboard-ev-21851-2027-03-13",
+      "date": "2027-03-13",
+      "venue": "billboard",
+      "title": "bird",
+      "subtitle": "-sings Early Years 『bird』 & 『MINDTRAVEL』 Part 3-",
+      "genre": "",
+      "shows": [
+        "16:00",
+        "19:00"
+      ],
+      "price": "¥8,400〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21851/top/top_ev-21851_1_1796803569.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21851&date=2027-03-13",
+      "source": "https://www.billboard-live.com/tokyo"
+    },
+    {
       "id": "blue-note-2027-03-13-kurt rosenwinkel\"cover zone\"",
       "date": "2027-03-13",
       "venue": "blue-note",
@@ -4410,8 +4446,8 @@
         "20:30"
       ],
       "price": "¥12,300〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売開始前",
+      "availabilityType": "upcoming",
       "image": "https://www.billboard-live.com/public/event_img/ev-21813/top/top_ev-21813_1_1794455895.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21813&date=2027-03-17",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4464,8 +4500,8 @@
         "20:30"
       ],
       "price": "¥12,300〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売開始前",
+      "availabilityType": "upcoming",
       "image": "https://www.billboard-live.com/public/event_img/ev-21813/top/top_ev-21813_1_1794455895.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21813&date=2027-03-18",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4909,19 +4945,19 @@
     "blue-note": {
       "ok": true,
       "count": 106,
-      "updatedAt": "2026-12-13T21:46:47.499Z",
+      "updatedAt": "2026-12-14T14:18:31.686Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 80,
-      "updatedAt": "2026-12-13T21:46:47.499Z",
+      "updatedAt": "2026-12-14T14:18:31.686Z",
       "error": null
     },
     "billboard": {
       "ok": true,
-      "count": 90,
-      "updatedAt": "2026-12-13T21:46:47.499Z",
+      "count": 92,
+      "updatedAt": "2026-12-14T14:18:31.686Z",
       "error": null
     }
   }
