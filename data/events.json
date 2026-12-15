@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:18:31.686Z",
+  "updatedAt": "2026-12-15T14:00:16.636Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -581,10 +581,7 @@
       "title": "THREE VISITORS featuring EDWARD SIMON, SCOTT COLLEY &amp; BRIAN BLADE",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥11,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -617,10 +614,7 @@
       "title": "DOMi &amp; JD BECK",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "21:00"
-      ],
+      "shows": [],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -653,10 +647,7 @@
       "title": "THREE VISITORS featuring EDWARD SIMON, SCOTT COLLEY &amp; BRIAN BLADE",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥11,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -676,8 +667,8 @@
         "21:00"
       ],
       "price": "¥8,900〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売終了",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21540/top/top_ev-21540_1_1781862742.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21540&date=2026-12-15",
       "source": "https://www.billboard-live.com/tokyo"
@@ -765,8 +756,8 @@
         "20:30"
       ],
       "price": "¥8,700〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21596/top/top_ev-21595_1_1784244837.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21596&date=2026-12-16",
       "source": "https://www.billboard-live.com/tokyo"
@@ -1429,8 +1420,8 @@
         "20:30"
       ],
       "price": "¥9,800〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21679/top/top_ev-21677_1_1788520089.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21679&date=2026-12-29",
       "source": "https://www.billboard-live.com/tokyo"
@@ -2169,6 +2160,24 @@
       "image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5785.jpg",
       "url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5785",
       "source": "https://www.cottonclubjapan.co.jp/jp/"
+    },
+    {
+      "id": "billboard-ev-21904-2027-01-16",
+      "date": "2027-01-16",
+      "venue": "billboard",
+      "title": "OAU",
+      "subtitle": "New Acoustic New Year 2027",
+      "genre": "",
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
+      "price": "¥7,800〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21904/top/top_ev-21903_1_1797300905.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21904&date=2027-01-16",
+      "source": "https://www.billboard-live.com/tokyo"
     },
     {
       "id": "blue-note-2027-01-17-incognito",
@@ -4945,19 +4954,19 @@
     "blue-note": {
       "ok": true,
       "count": 106,
-      "updatedAt": "2026-12-14T14:18:31.686Z",
+      "updatedAt": "2026-12-15T14:00:16.636Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 80,
-      "updatedAt": "2026-12-14T14:18:31.686Z",
+      "updatedAt": "2026-12-15T14:00:16.636Z",
       "error": null
     },
     "billboard": {
       "ok": true,
-      "count": 92,
-      "updatedAt": "2026-12-14T14:18:31.686Z",
+      "count": 93,
+      "updatedAt": "2026-12-15T14:00:16.636Z",
       "error": null
     }
   }
