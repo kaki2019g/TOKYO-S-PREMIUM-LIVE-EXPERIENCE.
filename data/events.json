@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:39:01.293Z",
+  "updatedAt": "2026-12-16T21:08:49.609Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -728,10 +728,7 @@
       "title": "松原健之 クリスマスディナーショー2026",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "14:30",
-        "17:45"
-      ],
+      "shows": [],
       "price": "¥23,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -911,8 +908,8 @@
         "19:00"
       ],
       "price": "¥12,400〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21657/top/top_ev-21657_1_1788219976.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-19",
       "source": "https://www.billboard-live.com/tokyo"
@@ -1073,8 +1070,8 @@
         "20:30"
       ],
       "price": "¥12,400〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21657/top/top_ev-21657_1_1788219976.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-22",
       "source": "https://www.billboard-live.com/tokyo"
@@ -1271,8 +1268,8 @@
         "19:00"
       ],
       "price": "¥13,000〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21612/top/top_ev-21610_1_1784865981.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
       "source": "https://www.billboard-live.com/tokyo"
@@ -2096,8 +2093,8 @@
         "20:30"
       ],
       "price": "¥8,520〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21712/top/top_ev-21712_1_1790302316.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21712&date=2027-01-15",
       "source": "https://www.billboard-live.com/tokyo"
@@ -2600,8 +2597,8 @@
         "20:30"
       ],
       "price": "¥9,900〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21789/top/top_ev-21789_1_1793156046.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21789&date=2027-01-25",
       "source": "https://www.billboard-live.com/tokyo"
@@ -3161,6 +3158,24 @@
       "availabilityType": "unknown",
       "image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5789.jpg",
       "url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5789",
+      "source": "https://www.cottonclubjapan.co.jp/jp/"
+    },
+    {
+      "id": "cotton-club-2027-02-08-toko furuuchi with piano trio",
+      "date": "2027-02-08",
+      "venue": "cotton-club",
+      "title": "TOKO FURUUCHI with Piano Trio",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
+      "price": "¥8,500",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5812.jpg",
+      "url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5812",
       "source": "https://www.cottonclubjapan.co.jp/jp/"
     },
     {
@@ -4583,6 +4598,24 @@
       "source": "https://www.bluenote.co.jp/jp/"
     },
     {
+      "id": "cotton-club-2027-03-22-ekep nkwelle",
+      "date": "2027-03-22",
+      "venue": "cotton-club",
+      "title": "EKEP NKWELLE",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
+      "price": "¥8,800",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5813.jpg",
+      "url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5813",
+      "source": "https://www.cottonclubjapan.co.jp/jp/"
+    },
+    {
       "id": "blue-note-2027-03-23-ben wendel : barcode",
       "date": "2027-03-23",
       "venue": "blue-note",
@@ -4599,6 +4632,24 @@
       "image": "https://reserve.bluenote.co.jp/reserve/img/event/4037.jpg",
       "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4037",
       "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
+      "id": "cotton-club-2027-03-23-ekep nkwelle",
+      "date": "2027-03-23",
+      "venue": "cotton-club",
+      "title": "EKEP NKWELLE",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
+      "price": "¥8,800",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5813.jpg",
+      "url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5813",
+      "source": "https://www.cottonclubjapan.co.jp/jp/"
     },
     {
       "id": "billboard-ev-21864-2027-03-23",
@@ -4707,6 +4758,24 @@
       "image": "https://reserve.bluenote.co.jp/reserve/img/event/4048.jpg",
       "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4048",
       "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
+      "id": "billboard-ev-21910-2027-03-27",
+      "date": "2027-03-27",
+      "venue": "billboard",
+      "title": "THE BAWDIES × HOT DOG EXPRESS",
+      "subtitle": "HOT DOG RECORDS 2nd Anniversary THANKS PARTY!!",
+      "genre": "",
+      "shows": [
+        "15:00",
+        "18:00"
+      ],
+      "price": "¥8,200〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21910/top/top_ev-21909_1_1797406006.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21910&date=2027-03-27",
+      "source": "https://www.billboard-live.com/tokyo"
     },
     {
       "id": "billboard-ev-21842-2027-04-02",
@@ -4985,19 +5054,19 @@
     "blue-note": {
       "ok": true,
       "count": 106,
-      "updatedAt": "2026-12-16T08:39:01.293Z",
+      "updatedAt": "2026-12-16T21:08:49.609Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
-      "count": 80,
-      "updatedAt": "2026-12-16T08:39:01.293Z",
+      "count": 83,
+      "updatedAt": "2026-12-16T21:08:49.609Z",
       "error": null
     },
     "billboard": {
       "ok": true,
-      "count": 95,
-      "updatedAt": "2026-12-16T08:39:01.293Z",
+      "count": 96,
+      "updatedAt": "2026-12-16T21:08:49.609Z",
       "error": null
     }
   }
