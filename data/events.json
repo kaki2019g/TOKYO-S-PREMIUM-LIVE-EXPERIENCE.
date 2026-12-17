@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:16:13.405Z",
+  "updatedAt": "2026-12-17T22:09:45.158Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -710,10 +710,7 @@
       "title": "TROPICAL JAZZ BIG BAND",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -779,10 +776,7 @@
       "title": "MARLENE - Timeless Elegance - featuring THREESOME &amp; Strings",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -797,10 +791,7 @@
       "title": "TROPICAL JAZZ BIG BAND",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1016,8 +1007,8 @@
         "20:30"
       ],
       "price": "¥12,400〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21657/top/top_ev-21657_1_1788219976.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-21",
       "source": "https://www.billboard-live.com/tokyo"
@@ -5126,19 +5117,19 @@
     "blue-note": {
       "ok": true,
       "count": 108,
-      "updatedAt": "2026-12-17T13:16:13.405Z",
+      "updatedAt": "2026-12-17T22:09:45.158Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 83,
-      "updatedAt": "2026-12-17T13:16:13.405Z",
+      "updatedAt": "2026-12-17T22:09:45.158Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 98,
-      "updatedAt": "2026-12-17T13:16:13.405Z",
+      "updatedAt": "2026-12-17T22:09:45.158Z",
       "error": null
     }
   }
