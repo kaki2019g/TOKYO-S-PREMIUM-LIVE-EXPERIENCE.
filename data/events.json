@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:04:48.175Z",
+  "updatedAt": "2026-12-19T05:21:11.917Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -899,7 +899,7 @@
         "19:00"
       ],
       "price": "¥12,400〜",
-      "availability": "SOLD OUT",
+      "availability": "販売終了",
       "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21657/top/top_ev-21657_1_1788219976.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-19",
@@ -3181,8 +3181,8 @@
         "20:30"
       ],
       "price": "¥8,500〜",
-      "availability": "販売開始前",
-      "availabilityType": "upcoming",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21873/top/top_ev-21873_1_1796008903.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21873&date=2027-02-08",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4510,8 +4510,8 @@
         "20:30"
       ],
       "price": "¥12,300〜",
-      "availability": "販売開始前",
-      "availabilityType": "upcoming",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21813/top/top_ev-21813_1_1794455895.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21813&date=2027-03-17",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4852,8 +4852,8 @@
         "18:00"
       ],
       "price": "¥8,500〜",
-      "availability": "販売開始前",
-      "availabilityType": "upcoming",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21873/top/top_ev-21873_1_1796008903.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21873&date=2027-04-04",
       "source": "https://www.billboard-live.com/tokyo"
@@ -5117,19 +5117,19 @@
     "blue-note": {
       "ok": true,
       "count": 108,
-      "updatedAt": "2026-12-18T22:04:48.175Z",
+      "updatedAt": "2026-12-19T05:21:11.917Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 83,
-      "updatedAt": "2026-12-18T22:04:48.175Z",
+      "updatedAt": "2026-12-19T05:21:11.917Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 98,
-      "updatedAt": "2026-12-18T22:04:48.175Z",
+      "updatedAt": "2026-12-19T05:21:11.917Z",
       "error": null
     }
   }
