@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:20:41.530Z",
+  "updatedAt": "2026-12-19T21:25:19.674Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -806,9 +806,7 @@
       "title": "AKIKO WADA -SOUL POWER-",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "19:00"
-      ],
+      "shows": [],
       "price": "¥18,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -841,10 +839,7 @@
       "title": "JASON MORAN plays DUKE ELLINGTON",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -859,9 +854,7 @@
       "title": "AKIKO WADA -SOUL POWER-",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00"
-      ],
+      "shows": [],
       "price": "¥18,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -876,10 +869,7 @@
       "title": "JASON MORAN plays DUKE ELLINGTON",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -2588,8 +2578,8 @@
         "20:30"
       ],
       "price": "¥9,900〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21789/top/top_ev-21789_1_1793156046.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21789&date=2027-01-25",
       "source": "https://www.billboard-live.com/tokyo"
@@ -5117,19 +5107,19 @@
     "blue-note": {
       "ok": true,
       "count": 108,
-      "updatedAt": "2026-12-19T12:20:41.530Z",
+      "updatedAt": "2026-12-19T21:25:19.674Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 83,
-      "updatedAt": "2026-12-19T12:20:41.530Z",
+      "updatedAt": "2026-12-19T21:25:19.674Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 98,
-      "updatedAt": "2026-12-19T12:20:41.530Z",
+      "updatedAt": "2026-12-19T21:25:19.674Z",
       "error": null
     }
   }
