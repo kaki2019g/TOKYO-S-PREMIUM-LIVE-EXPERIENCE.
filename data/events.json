@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:27:35.691Z",
+  "updatedAt": "2026-12-20T21:41:48.502Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -920,10 +920,7 @@
       "title": "kanekoayanoと荒地のエリカたち live",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥7,700",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -938,10 +935,7 @@
       "title": "Salyu × Strings A Christmas Evening of Light",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥8,800",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -997,8 +991,8 @@
         "20:30"
       ],
       "price": "¥12,400〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21657/top/top_ev-21657_1_1788219976.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-21",
       "source": "https://www.billboard-live.com/tokyo"
@@ -5107,19 +5101,19 @@
     "blue-note": {
       "ok": true,
       "count": 108,
-      "updatedAt": "2026-12-20T12:27:35.691Z",
+      "updatedAt": "2026-12-20T21:41:48.502Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 83,
-      "updatedAt": "2026-12-20T12:27:35.691Z",
+      "updatedAt": "2026-12-20T21:41:48.502Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 98,
-      "updatedAt": "2026-12-20T12:27:35.691Z",
+      "updatedAt": "2026-12-20T21:41:48.502Z",
       "error": null
     }
   }
