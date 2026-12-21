@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:47:50.035Z",
+  "updatedAt": "2026-12-21T15:35:27.955Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -950,10 +950,7 @@
       "title": "COREY KING \"Change the Wind\"",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥9,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -991,7 +988,7 @@
         "20:30"
       ],
       "price": "¥12,400〜",
-      "availability": "SOLD OUT",
+      "availability": "販売終了",
       "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21657/top/top_ev-21657_1_1788219976.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21657&date=2026-12-21",
@@ -3021,8 +3018,8 @@
         "20:30"
       ],
       "price": "¥9,300〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21771/top/top_ev-21771_1_1792668716.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21771&date=2027-02-05",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4386,8 +4383,8 @@
         "19:00"
       ],
       "price": "¥8,400〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売開始前",
+      "availabilityType": "upcoming",
       "image": "https://www.billboard-live.com/public/event_img/ev-21851/top/top_ev-21851_1_1796803569.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21851&date=2027-03-13",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4427,6 +4424,24 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21797/top/top_ev-21797_1_1793759430.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21797&date=2027-03-15",
       "source": "https://www.billboard-live.com/tokyo"
+    },
+    {
+      "id": "blue-note-2027-03-16-nai palm from hiatus kaiyote",
+      "date": "2027-03-16",
+      "venue": "blue-note",
+      "title": "NAI PALM from HIATUS KAIYOTE",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
+      "price": "¥12,000",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4054.jpg",
+      "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4054",
+      "source": "https://www.bluenote.co.jp/jp/"
     },
     {
       "id": "billboard-ev-21797-2027-03-16",
@@ -4494,8 +4509,8 @@
         "20:30"
       ],
       "price": "¥12,300〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "販売開始前",
+      "availabilityType": "upcoming",
       "image": "https://www.billboard-live.com/public/event_img/ev-21813/top/top_ev-21813_1_1794455895.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21813&date=2027-03-17",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4944,8 +4959,8 @@
         "19:30"
       ],
       "price": "¥7,000〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売開始前",
+      "availabilityType": "upcoming",
       "image": "https://www.billboard-live.com/public/event_img/ev-21887/top/top_ev-21887_1_1796697569.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21887&date=2027-04-10",
       "source": "https://www.billboard-live.com/tokyo"
@@ -5034,8 +5049,8 @@
         "20:30"
       ],
       "price": "¥8,400〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売開始前",
+      "availabilityType": "upcoming",
       "image": "https://www.billboard-live.com/public/event_img/ev-21889/top/top_ev-21889_1_1796715119.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21889&date=2027-04-26",
       "source": "https://www.billboard-live.com/tokyo"
@@ -5052,8 +5067,8 @@
         "19:00"
       ],
       "price": "¥12,300〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売開始前",
+      "availabilityType": "upcoming",
       "image": "https://www.billboard-live.com/public/event_img/ev-21867/top/top_ev-21867_1_1796185278.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21867&date=2027-05-01",
       "source": "https://www.billboard-live.com/tokyo"
@@ -5070,8 +5085,8 @@
         "19:00"
       ],
       "price": "¥12,300〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売開始前",
+      "availabilityType": "upcoming",
       "image": "https://www.billboard-live.com/public/event_img/ev-21867/top/top_ev-21867_1_1796185278.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21867&date=2027-05-02",
       "source": "https://www.billboard-live.com/tokyo"
@@ -5100,20 +5115,20 @@
   "sources": {
     "blue-note": {
       "ok": true,
-      "count": 108,
-      "updatedAt": "2026-12-21T05:47:50.035Z",
+      "count": 109,
+      "updatedAt": "2026-12-21T15:35:27.955Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 83,
-      "updatedAt": "2026-12-21T05:47:50.035Z",
+      "updatedAt": "2026-12-21T15:35:27.955Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 98,
-      "updatedAt": "2026-12-21T05:47:50.035Z",
+      "updatedAt": "2026-12-21T15:35:27.955Z",
       "error": null
     }
   }
