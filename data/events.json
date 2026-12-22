@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:11:15.275Z",
+  "updatedAt": "2026-12-22T23:12:47.834Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -1001,10 +1001,7 @@
       "title": "GLAY TAKURO Christmas Live \"Journey without a map 2026\"",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥12,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -5188,19 +5185,19 @@
     "blue-note": {
       "ok": true,
       "count": 109,
-      "updatedAt": "2026-12-22T14:11:15.275Z",
+      "updatedAt": "2026-12-22T23:12:47.834Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 83,
-      "updatedAt": "2026-12-22T14:11:15.275Z",
+      "updatedAt": "2026-12-22T23:12:47.834Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 102,
-      "updatedAt": "2026-12-22T14:11:15.275Z",
+      "updatedAt": "2026-12-22T23:12:47.834Z",
       "error": null
     }
   }
