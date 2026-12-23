@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:56:19.093Z",
+  "updatedAt": "2026-12-23T23:04:27.209Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -965,10 +965,7 @@
       "title": "HOLLY COLE : Swinging Christmas with Strings",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1016,10 +1013,7 @@
       "title": "HOLLY COLE : Swinging Christmas with Strings",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1052,10 +1046,7 @@
       "title": "HOLLY COLE : Swinging Christmas with Strings",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "20:30"
-      ],
+      "shows": [],
       "price": "¥11,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -5220,19 +5211,19 @@
     "blue-note": {
       "ok": true,
       "count": 109,
-      "updatedAt": "2026-12-23T13:56:19.093Z",
+      "updatedAt": "2026-12-23T23:04:27.209Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 87,
-      "updatedAt": "2026-12-23T13:56:19.093Z",
+      "updatedAt": "2026-12-23T23:04:27.209Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 100,
-      "updatedAt": "2026-12-23T13:56:19.093Z",
+      "updatedAt": "2026-12-23T23:04:27.209Z",
       "error": null
     }
   }
