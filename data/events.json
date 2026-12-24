@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:04:27.209Z",
+  "updatedAt": "2026-12-24T06:14:42.941Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -2143,8 +2143,8 @@
         "19:30"
       ],
       "price": "¥7,800〜",
-      "availability": "販売開始前",
-      "availabilityType": "upcoming",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21904/top/top_ev-21903_1_1797300905.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21904&date=2027-01-16",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4827,6 +4827,24 @@
       "source": "https://www.cottonclubjapan.co.jp/jp/"
     },
     {
+      "id": "billboard-ev-21916-2027-03-25",
+      "date": "2027-03-25",
+      "venue": "billboard",
+      "title": "野宮真貴",
+      "subtitle": "デビュー45周年ライブツアー “Miss Maki Nomiya sings at 45rpm”",
+      "genre": "",
+      "shows": [
+        "17:30",
+        "20:30"
+      ],
+      "price": "¥8,200〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21916/top/top_ev-21916_1_1797820936.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21916&date=2027-03-25",
+      "source": "https://www.billboard-live.com/tokyo"
+    },
+    {
       "id": "blue-note-2027-03-26-the olllam",
       "date": "2027-03-26",
       "venue": "blue-note",
@@ -4843,6 +4861,24 @@
       "image": "https://reserve.bluenote.co.jp/reserve/img/event/4048.jpg",
       "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4048",
       "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
+      "id": "billboard-ev-21916-2027-03-26",
+      "date": "2027-03-26",
+      "venue": "billboard",
+      "title": "野宮真貴",
+      "subtitle": "デビュー45周年ライブツアー “Miss Maki Nomiya sings at 45rpm”",
+      "genre": "",
+      "shows": [
+        "17:30",
+        "20:30"
+      ],
+      "price": "¥8,200〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21916/top/top_ev-21916_1_1797820936.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21916&date=2027-03-26",
+      "source": "https://www.billboard-live.com/tokyo"
     },
     {
       "id": "billboard-ev-21910-2027-03-27",
@@ -5211,19 +5247,19 @@
     "blue-note": {
       "ok": true,
       "count": 109,
-      "updatedAt": "2026-12-23T23:04:27.209Z",
+      "updatedAt": "2026-12-24T06:14:42.941Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 87,
-      "updatedAt": "2026-12-23T23:04:27.209Z",
+      "updatedAt": "2026-12-24T06:14:42.941Z",
       "error": null
     },
     "billboard": {
       "ok": true,
-      "count": 100,
-      "updatedAt": "2026-12-23T23:04:27.209Z",
+      "count": 102,
+      "updatedAt": "2026-12-24T06:14:42.941Z",
       "error": null
     }
   }
