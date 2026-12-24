@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:14:42.941Z",
+  "updatedAt": "2026-12-24T14:04:04.414Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -1138,8 +1138,8 @@
         "21:00"
       ],
       "price": "¥8,000〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売終了",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21817/top/top_ev-21817_1_1793961774.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21817&date=2026-12-24",
       "source": "https://www.billboard-live.com/tokyo"
@@ -3121,6 +3121,24 @@
       "source": "https://www.billboard-live.com/tokyo"
     },
     {
+      "id": "blue-note-2027-02-07-wonk live at blue note tokyo 2027",
+      "date": "2027-02-07",
+      "venue": "blue-note",
+      "title": "WONK LIVE at Blue Note Tokyo 2027",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
+      "price": "¥8,800",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4055.jpg",
+      "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4055",
+      "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
       "id": "cotton-club-2027-02-07-伊東たけし メロウ・マッドネス・セプテット \"luxury night 2027\"",
       "date": "2027-02-07",
       "venue": "cotton-club",
@@ -3155,6 +3173,24 @@
       "image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5812.jpg",
       "url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5812",
       "source": "https://www.cottonclubjapan.co.jp/jp/"
+    },
+    {
+      "id": "blue-note-2027-02-08-wonk live at blue note tokyo 2027",
+      "date": "2027-02-08",
+      "venue": "blue-note",
+      "title": "WONK LIVE at Blue Note Tokyo 2027",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
+      "price": "¥8,800",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4055.jpg",
+      "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4055",
+      "source": "https://www.bluenote.co.jp/jp/"
     },
     {
       "id": "billboard-ev-21873-2027-02-08",
@@ -3817,6 +3853,24 @@
       "availabilityType": "unknown",
       "image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5787.jpg",
       "url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5787",
+      "source": "https://www.cottonclubjapan.co.jp/jp/"
+    },
+    {
+      "id": "cotton-club-2027-02-24-allen hinds allen hinds &amp; tokyo urban soul - live at cotton club -",
+      "date": "2027-02-24",
+      "venue": "cotton-club",
+      "title": "ALLEN HINDS Allen Hinds &amp; Tokyo Urban Soul - Live at COTTON CLUB -",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
+      "price": "¥8,800",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5815.jpg",
+      "url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5815",
       "source": "https://www.cottonclubjapan.co.jp/jp/"
     },
     {
@@ -4647,6 +4701,24 @@
       "source": "https://www.billboard-live.com/tokyo"
     },
     {
+      "id": "blue-note-2027-03-20-kento tsubosaka trio - lines",
+      "date": "2027-03-20",
+      "venue": "blue-note",
+      "title": "KENTO TSUBOSAKA TRIO - Lines",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "16:30",
+        "19:30"
+      ],
+      "price": "¥6,600",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4057.jpg",
+      "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4057",
+      "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
       "id": "blue-note-2027-03-21-ben wendel : barcode",
       "date": "2027-03-21",
       "venue": "blue-note",
@@ -4663,6 +4735,24 @@
       "image": "https://reserve.bluenote.co.jp/reserve/img/event/4037.jpg",
       "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4037",
       "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
+      "id": "cotton-club-2027-03-21-東山義久 sparkling ying ～birthday 2027～ ー春の盛りに爛漫の宴ー",
+      "date": "2027-03-21",
+      "venue": "cotton-club",
+      "title": "東山義久 Sparkling Ying ～Birthday 2027～ ー春の盛りに爛漫の宴ー",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "15:30",
+        "18:30"
+      ],
+      "price": "¥11,000",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.cottonclubjapan.co.jp/reserve/img/event/5818.jpg",
+      "url": "https://reserve.cottonclubjapan.co.jp/reserve/schedule/exec/5818",
+      "source": "https://www.cottonclubjapan.co.jp/jp/"
     },
     {
       "id": "blue-note-2027-03-22-ben wendel : barcode",
@@ -5151,6 +5241,24 @@
       "source": "https://www.billboard-live.com/tokyo"
     },
     {
+      "id": "billboard-ev-21932-2027-04-28",
+      "date": "2027-04-28",
+      "venue": "billboard",
+      "title": "松岡直也 生誕90年祭 “Forever in Our Hearts”",
+      "subtitle": "The Music of NAOYA MATSUOKA & WESING",
+      "genre": "",
+      "shows": [
+        "17:30",
+        "20:30"
+      ],
+      "price": "¥8,000〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21932/top/top_ev-21932_1_1798004745.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21932&date=2027-04-28",
+      "source": "https://www.billboard-live.com/tokyo"
+    },
+    {
       "id": "billboard-ev-21867-2027-05-01",
       "date": "2027-05-01",
       "venue": "billboard",
@@ -5246,20 +5354,20 @@
   "sources": {
     "blue-note": {
       "ok": true,
-      "count": 109,
-      "updatedAt": "2026-12-24T06:14:42.941Z",
+      "count": 112,
+      "updatedAt": "2026-12-24T14:04:04.414Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
-      "count": 87,
-      "updatedAt": "2026-12-24T06:14:42.941Z",
+      "count": 89,
+      "updatedAt": "2026-12-24T14:04:04.414Z",
       "error": null
     },
     "billboard": {
       "ok": true,
-      "count": 102,
-      "updatedAt": "2026-12-24T06:14:42.941Z",
+      "count": 103,
+      "updatedAt": "2026-12-24T14:04:04.414Z",
       "error": null
     }
   }
