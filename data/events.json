@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:13:39.243Z",
+  "updatedAt": "2026-12-25T13:59:00.920Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -1174,8 +1174,8 @@
         "20:30"
       ],
       "price": "¥13,000〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売終了",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21857/top/top_ev-21610_1_1784865981.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21857&date=2026-12-25",
       "source": "https://www.billboard-live.com/tokyo"
@@ -1228,8 +1228,8 @@
         "19:00"
       ],
       "price": "¥13,000〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21612/top/top_ev-21610_1_1784865981.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21612&date=2026-12-26",
       "source": "https://www.billboard-live.com/tokyo"
@@ -1802,8 +1802,8 @@
         "20:00"
       ],
       "price": "¥11,600〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21747/top/top_ev-21747_1_1792030131.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21747&date=2027-01-10",
       "source": "https://www.billboard-live.com/tokyo"
@@ -2071,8 +2071,8 @@
         "20:30"
       ],
       "price": "¥8,520〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21712/top/top_ev-21712_1_1790302316.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21712&date=2027-01-15",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4377,6 +4377,24 @@
       "source": "https://www.bluenote.co.jp/jp/"
     },
     {
+      "id": "blue-note-2027-03-09-the kinashi noritake",
+      "date": "2027-03-09",
+      "venue": "blue-note",
+      "title": "THE KINASHI NORITAKE",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
+      "price": "¥13,000",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4056.jpg",
+      "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4056",
+      "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
       "id": "billboard-ev-21936-2027-03-10",
       "date": "2027-03-10",
       "venue": "billboard",
@@ -4393,6 +4411,24 @@
       "image": "https://www.billboard-live.com/public/event_img/ev-21936/top/top_ev-21936_1_1798026426.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21936&date=2027-03-10",
       "source": "https://www.billboard-live.com/tokyo"
+    },
+    {
+      "id": "blue-note-2027-03-10-the kinashi noritake",
+      "date": "2027-03-10",
+      "venue": "blue-note",
+      "title": "THE KINASHI NORITAKE",
+      "subtitle": "",
+      "genre": "",
+      "shows": [
+        "18:00",
+        "20:30"
+      ],
+      "price": "¥13,000",
+      "availability": "公式サイトで確認",
+      "availabilityType": "unknown",
+      "image": "https://reserve.bluenote.co.jp/reserve/img/event/4056.jpg",
+      "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4056",
+      "source": "https://www.bluenote.co.jp/jp/"
     },
     {
       "id": "blue-note-2027-03-11-kurt rosenwinkel\"cover zone\"",
@@ -5372,20 +5408,20 @@
   "sources": {
     "blue-note": {
       "ok": true,
-      "count": 112,
-      "updatedAt": "2026-12-25T06:13:39.243Z",
+      "count": 114,
+      "updatedAt": "2026-12-25T13:59:00.920Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 89,
-      "updatedAt": "2026-12-25T06:13:39.243Z",
+      "updatedAt": "2026-12-25T13:59:00.920Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 104,
-      "updatedAt": "2026-12-25T06:13:39.243Z",
+      "updatedAt": "2026-12-25T13:59:00.920Z",
       "error": null
     }
   }
