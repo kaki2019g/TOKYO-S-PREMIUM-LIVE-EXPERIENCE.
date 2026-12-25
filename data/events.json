@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:00:19.722Z",
+  "updatedAt": "2026-12-25T06:13:39.243Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -4064,8 +4064,8 @@
         "18:30"
       ],
       "price": "¥9,300〜",
-      "availability": "販売開始前",
-      "availabilityType": "upcoming",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21835/top/top_ev-21834_1_1794559739.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21835&date=2027-02-27",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4375,6 +4375,24 @@
       "image": "https://reserve.bluenote.co.jp/reserve/img/event/4036.jpg",
       "url": "https://reserve.bluenote.co.jp/reserve/schedule/exec/4036",
       "source": "https://www.bluenote.co.jp/jp/"
+    },
+    {
+      "id": "billboard-ev-21936-2027-03-10",
+      "date": "2027-03-10",
+      "venue": "billboard",
+      "title": "Answer to Remember",
+      "subtitle": "ビルボードライブツアー2027 “いよいよ新作⁉もうちと待っててワッツアップ！”",
+      "genre": "",
+      "shows": [
+        "18:00",
+        "21:00"
+      ],
+      "price": "¥6,200〜",
+      "availability": "予約受付中",
+      "availabilityType": "available",
+      "image": "https://www.billboard-live.com/public/event_img/ev-21936/top/top_ev-21936_1_1798026426.jpg",
+      "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21936&date=2027-03-10",
+      "source": "https://www.billboard-live.com/tokyo"
     },
     {
       "id": "blue-note-2027-03-11-kurt rosenwinkel\"cover zone\"",
@@ -5355,19 +5373,19 @@
     "blue-note": {
       "ok": true,
       "count": 112,
-      "updatedAt": "2026-12-24T23:00:19.722Z",
+      "updatedAt": "2026-12-25T06:13:39.243Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 89,
-      "updatedAt": "2026-12-24T23:00:19.722Z",
+      "updatedAt": "2026-12-25T06:13:39.243Z",
       "error": null
     },
     "billboard": {
       "ok": true,
-      "count": 103,
-      "updatedAt": "2026-12-24T23:00:19.722Z",
+      "count": 104,
+      "updatedAt": "2026-12-25T06:13:39.243Z",
       "error": null
     }
   }
