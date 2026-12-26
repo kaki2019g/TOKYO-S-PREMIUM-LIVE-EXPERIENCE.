@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:16:10.692Z",
+  "updatedAt": "2026-12-26T21:56:49.135Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -1232,10 +1232,7 @@
       "title": "山中千尋トリオ バースデイ・スペシャル・ライヴ 2026",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥8,000",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -5400,19 +5397,19 @@
     "blue-note": {
       "ok": true,
       "count": 114,
-      "updatedAt": "2026-12-26T13:16:10.692Z",
+      "updatedAt": "2026-12-26T21:56:49.135Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 89,
-      "updatedAt": "2026-12-26T13:16:10.692Z",
+      "updatedAt": "2026-12-26T21:56:49.135Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 104,
-      "updatedAt": "2026-12-26T13:16:10.692Z",
+      "updatedAt": "2026-12-26T21:56:49.135Z",
       "error": null
     }
   }
