@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:27:42.139Z",
+  "updatedAt": "2026-12-27T22:22:16.078Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -1094,10 +1094,7 @@
       "title": "Christmas Evening with EMMET COHEN",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "21:00"
-      ],
+      "shows": [],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1145,10 +1142,7 @@
       "title": "Christmas Evening with EMMET COHEN",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "18:00",
-        "21:00"
-      ],
+      "shows": [],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1196,10 +1190,7 @@
       "title": "Christmas Evening with EMMET COHEN",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1247,10 +1238,7 @@
       "title": "Christmas Evening with EMMET COHEN",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥9,900",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -1283,10 +1271,7 @@
       "title": "SCOOBIE DO チャンプレコード20周年！デラックスワンマンショー！",
       "subtitle": "",
       "genre": "",
-      "shows": [
-        "16:30",
-        "19:30"
-      ],
+      "shows": [],
       "price": "¥7,500",
       "availability": "公式サイトで確認",
       "availabilityType": "unknown",
@@ -5397,19 +5382,19 @@
     "blue-note": {
       "ok": true,
       "count": 114,
-      "updatedAt": "2026-12-27T13:27:42.139Z",
+      "updatedAt": "2026-12-27T22:22:16.078Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 89,
-      "updatedAt": "2026-12-27T13:27:42.139Z",
+      "updatedAt": "2026-12-27T22:22:16.078Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 104,
-      "updatedAt": "2026-12-27T13:27:42.139Z",
+      "updatedAt": "2026-12-27T22:22:16.078Z",
       "error": null
     }
   }
