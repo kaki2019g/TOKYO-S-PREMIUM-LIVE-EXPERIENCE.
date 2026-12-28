@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:47:28.638Z",
+  "updatedAt": "2026-12-28T22:34:14.355Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -2997,8 +2997,8 @@
         "20:30"
       ],
       "price": "¥9,300〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21771/top/top_ev-21771_1_1792668716.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21771&date=2027-02-05",
       "source": "https://www.billboard-live.com/tokyo"
@@ -5382,19 +5382,19 @@
     "blue-note": {
       "ok": true,
       "count": 114,
-      "updatedAt": "2026-12-28T06:47:28.638Z",
+      "updatedAt": "2026-12-28T22:34:14.355Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 89,
-      "updatedAt": "2026-12-28T06:47:28.638Z",
+      "updatedAt": "2026-12-28T22:34:14.355Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 104,
-      "updatedAt": "2026-12-28T06:47:28.638Z",
+      "updatedAt": "2026-12-28T22:34:14.355Z",
       "error": null
     }
   }
