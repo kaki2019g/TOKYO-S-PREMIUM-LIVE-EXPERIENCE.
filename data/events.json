@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:22:16.078Z",
+  "updatedAt": "2026-12-28T06:47:28.638Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -1327,8 +1327,8 @@
         "20:30"
       ],
       "price": "¥9,900〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売終了",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21741/top/top_ev-21740_1_1791526166.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21741&date=2026-12-28",
       "source": "https://www.billboard-live.com/tokyo"
@@ -1865,8 +1865,8 @@
         "20:30"
       ],
       "price": "¥11,600〜",
-      "availability": "販売開始前",
-      "availabilityType": "upcoming",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21929/top/top_ev-21748_1_1791856850.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21929&date=2027-01-12",
       "source": "https://www.billboard-live.com/tokyo"
@@ -3249,8 +3249,8 @@
         "21:00"
       ],
       "price": "¥10,500〜",
-      "availability": "販売開始前",
-      "availabilityType": "upcoming",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21891/top/top_ev-21891_1_1796878597.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21891&date=2027-02-10",
       "source": "https://www.billboard-live.com/tokyo"
@@ -5135,8 +5135,8 @@
         "20:30"
       ],
       "price": "¥9,500〜",
-      "availability": "販売開始前",
-      "availabilityType": "upcoming",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21881/top/top_ev-21881_1_1796354527.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21881&date=2027-04-09",
       "source": "https://www.billboard-live.com/tokyo"
@@ -5382,19 +5382,19 @@
     "blue-note": {
       "ok": true,
       "count": 114,
-      "updatedAt": "2026-12-27T22:22:16.078Z",
+      "updatedAt": "2026-12-28T06:47:28.638Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 89,
-      "updatedAt": "2026-12-27T22:22:16.078Z",
+      "updatedAt": "2026-12-28T06:47:28.638Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 104,
-      "updatedAt": "2026-12-27T22:22:16.078Z",
+      "updatedAt": "2026-12-28T06:47:28.638Z",
       "error": null
     }
   }
