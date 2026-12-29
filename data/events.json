@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:15:58.815Z",
+  "updatedAt": "2026-12-29T20:02:24.351Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -2548,8 +2548,8 @@
         "20:30"
       ],
       "price": "¥9,900〜",
-      "availability": "SOLD OUT",
-      "availabilityType": "sold-out",
+      "availability": "予約受付中",
+      "availabilityType": "available",
       "image": "https://www.billboard-live.com/public/event_img/ev-21789/top/top_ev-21789_1_1793156046.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21789&date=2027-01-25",
       "source": "https://www.billboard-live.com/tokyo"
@@ -4307,8 +4307,8 @@
         "18:00"
       ],
       "price": "¥8,000〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21826/top/top_ev-21825_1_1794469122.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21826&date=2027-03-07",
       "source": "https://www.billboard-live.com/tokyo"
@@ -5045,8 +5045,8 @@
         "20:30"
       ],
       "price": "¥6,600〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "販売開始前",
+      "availabilityType": "upcoming",
       "image": "https://www.billboard-live.com/public/event_img/ev-21911/top/top_ev-21911_1_1797475769.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21911&date=2027-04-01",
       "source": "https://www.billboard-live.com/tokyo"
@@ -5400,19 +5400,19 @@
     "blue-note": {
       "ok": true,
       "count": 114,
-      "updatedAt": "2026-12-29T07:15:58.815Z",
+      "updatedAt": "2026-12-29T20:02:24.351Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 89,
-      "updatedAt": "2026-12-29T07:15:58.815Z",
+      "updatedAt": "2026-12-29T20:02:24.351Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 105,
-      "updatedAt": "2026-12-29T07:15:58.815Z",
+      "updatedAt": "2026-12-29T20:02:24.351Z",
       "error": null
     }
   }
