@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:02:24.351Z",
+  "updatedAt": "2026-12-30T06:38:55.269Z",
   "events": [
     {
       "id": "blue-note-2026-12-01-gary bartz &amp; ntu",
@@ -5400,19 +5400,19 @@
     "blue-note": {
       "ok": true,
       "count": 114,
-      "updatedAt": "2026-12-29T20:02:24.351Z",
+      "updatedAt": "2026-12-30T06:38:55.269Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 89,
-      "updatedAt": "2026-12-29T20:02:24.351Z",
+      "updatedAt": "2026-12-30T06:38:55.269Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 105,
-      "updatedAt": "2026-12-29T20:02:24.351Z",
+      "updatedAt": "2026-12-30T06:38:55.269Z",
       "error": null
     }
   }
