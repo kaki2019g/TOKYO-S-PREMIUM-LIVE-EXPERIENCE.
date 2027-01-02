@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:34:08.816Z",
+  "updatedAt": "2027-01-02T18:29:11.287Z",
   "events": [
     {
       "id": "blue-note-2027-01-01-hiromi the trio project featuring james genus &amp; simon phillips",
@@ -2579,8 +2579,8 @@
         "18:30"
       ],
       "price": "¥9,300〜",
-      "availability": "予約受付中",
-      "availabilityType": "available",
+      "availability": "SOLD OUT",
+      "availabilityType": "sold-out",
       "image": "https://www.billboard-live.com/public/event_img/ev-21835/top/top_ev-21834_1_1794559739.jpg",
       "url": "https://www.billboard-live.com/tokyo/show?event_id=ev-21835&date=2027-02-27",
       "source": "https://www.billboard-live.com/tokyo"
@@ -3960,19 +3960,19 @@
     "blue-note": {
       "ok": true,
       "count": 83,
-      "updatedAt": "2027-01-02T06:34:08.816Z",
+      "updatedAt": "2027-01-02T18:29:11.287Z",
       "error": null
     },
     "cotton-club": {
       "ok": true,
       "count": 58,
-      "updatedAt": "2027-01-02T06:34:08.816Z",
+      "updatedAt": "2027-01-02T18:29:11.287Z",
       "error": null
     },
     "billboard": {
       "ok": true,
       "count": 78,
-      "updatedAt": "2027-01-02T06:34:08.816Z",
+      "updatedAt": "2027-01-02T18:29:11.287Z",
       "error": null
     }
   }
